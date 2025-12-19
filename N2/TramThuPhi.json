@@ -1,0 +1,5897 @@
+[
+  {
+    "id": "node/267557983",
+    "name": "Trạm thu phí (node/267557983)",
+    "coordinates": {
+      "longitude": 106.9148412,
+      "latitude": 20.8174879
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/366367389",
+    "name": "Trạm thu phí (node/366367389)",
+    "coordinates": {
+      "longitude": 106.7581609,
+      "latitude": 10.8197068
+    },
+    "charge": 77200
+  },
+  {
+    "id": "node/366384696",
+    "name": "Trạm thu phí (node/366384696)",
+    "coordinates": {
+      "longitude": 106.7667385,
+      "latitude": 10.673731
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/404465559",
+    "name": "Trạm thu phí (node/404465559)",
+    "coordinates": {
+      "longitude": 106.6153421,
+      "latitude": 10.6958371
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/404729664",
+    "name": "Trạm thu phí (node/404729664)",
+    "coordinates": {
+      "longitude": 106.6154699,
+      "latitude": 10.6953859
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/439439986",
+    "name": "Trạm Thu Phí Bắc Thăng Long - Nội Bài",
+    "coordinates": {
+      "longitude": 105.7799396,
+      "latitude": 21.2033703
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/481837637",
+    "name": "Trạm thu phí",
+    "coordinates": {
+      "longitude": 106.0125439,
+      "latitude": 20.949292
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/642099797",
+    "name": "Trạm thu phí (node/642099797)",
+    "coordinates": {
+      "longitude": 106.5084433,
+      "latitude": 20.7765312
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/668471135",
+    "name": "Trạm thu phí (node/668471135)",
+    "coordinates": {
+      "longitude": 108.5116708,
+      "latitude": 12.8128855
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/668471219",
+    "name": "Trạm thu phí (node/668471219)",
+    "coordinates": {
+      "longitude": 108.7501676,
+      "latitude": 12.7393881
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/668605383",
+    "name": "Trạm Thu Phí Hải Vân",
+    "coordinates": {
+      "longitude": 108.0847514,
+      "latitude": 16.2283609
+    },
+    "charge": 35000
+  },
+  {
+    "id": "node/668714123",
+    "name": "Trạm thu phí (node/668714123)",
+    "coordinates": {
+      "longitude": 106.4508467,
+      "latitude": 17.8902362
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/669393911",
+    "name": "Trạm thu phí (node/669393911)",
+    "coordinates": {
+      "longitude": 108.41825,
+      "latitude": 11.8835337
+    },
+    "charge": 30000
+  },
+  {
+    "id": "node/677353918",
+    "name": "Trạm Thu Phí Cam Thịnh",
+    "coordinates": {
+      "longitude": 109.1084688,
+      "latitude": 11.8724548
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/714480434",
+    "name": "Trạm thu phí (node/714480434)",
+    "coordinates": {
+      "longitude": 106.7649713,
+      "latitude": 10.7598681
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/963363717",
+    "name": "Trạm thu phí (node/963363717)",
+    "coordinates": {
+      "longitude": 105.7994888,
+      "latitude": 21.2142591
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/963363783",
+    "name": "Trạm thu phí (node/963363783)",
+    "coordinates": {
+      "longitude": 105.7995394,
+      "latitude": 21.2143894
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/991996647",
+    "name": "Trạm thu phí (node/991996647)",
+    "coordinates": {
+      "longitude": 103.8295649,
+      "latitude": 22.3300823
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1025708650",
+    "name": "Trạm Thu Phí Phú Bài",
+    "coordinates": {
+      "longitude": 107.7247979,
+      "latitude": 16.370602
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1274537951",
+    "name": "Trạm Thu phí Nam Cầu Giẽ",
+    "coordinates": {
+      "longitude": 105.9166475,
+      "latitude": 20.6651868
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1275931955",
+    "name": "Trạm thu phí (node/1275931955)",
+    "coordinates": {
+      "longitude": 105.4860086,
+      "latitude": 10.3174716
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1403291172",
+    "name": "Trạm thu phí (node/1403291172)",
+    "coordinates": {
+      "longitude": 108.4580042,
+      "latitude": 11.8595881
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1403291202",
+    "name": "Trạm thu phí (node/1403291202)",
+    "coordinates": {
+      "longitude": 108.4578695,
+      "latitude": 11.8596339
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1403291272",
+    "name": "Trạm thu phí (node/1403291272)",
+    "coordinates": {
+      "longitude": 108.4577136,
+      "latitude": 11.8596767
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1403291300",
+    "name": "Trạm thu phí (node/1403291300)",
+    "coordinates": {
+      "longitude": 108.4575487,
+      "latitude": 11.8597226
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1410617877",
+    "name": "Trạm thu phí (node/1410617877)",
+    "coordinates": {
+      "longitude": 106.6454934,
+      "latitude": 11.0051758
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1410617983",
+    "name": "Trạm thu phí (node/1410617983)",
+    "coordinates": {
+      "longitude": 106.6457209,
+      "latitude": 11.0052429
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1500090343",
+    "name": "Trạm thu phí (node/1500090343)",
+    "coordinates": {
+      "longitude": 106.5573667,
+      "latitude": 10.6819626
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1508894331",
+    "name": "Trạm thu phí (node/1508894331)",
+    "coordinates": {
+      "longitude": 106.9540057,
+      "latitude": 11.564026
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1588276876",
+    "name": "Trạm thu phí (node/1588276876)",
+    "coordinates": {
+      "longitude": 107.931366,
+      "latitude": 10.8752812
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1610766342",
+    "name": "Trạm thu phí (node/1610766342)",
+    "coordinates": {
+      "longitude": 107.096615,
+      "latitude": 10.5012541
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1785097877",
+    "name": "Trạm Thu phí Nam Cầu Giẽ",
+    "coordinates": {
+      "longitude": 105.9164289,
+      "latitude": 20.665234
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/1968639795",
+    "name": "Trạm thu phí (node/1968639795)",
+    "coordinates": {
+      "longitude": 109.031544,
+      "latitude": 14.7315381
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2028466031",
+    "name": "Trạm thu phí (node/2028466031)",
+    "coordinates": {
+      "longitude": 106.7592111,
+      "latitude": 10.8232822
+    },
+    "charge": 77200
+  },
+  {
+    "id": "node/2072605341",
+    "name": "Trạm thu phí (node/2072605341)",
+    "coordinates": {
+      "longitude": 106.6659654,
+      "latitude": 10.8153086
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2074102532",
+    "name": "Trạm thu phí (node/2074102532)",
+    "coordinates": {
+      "longitude": 106.6641593,
+      "latitude": 10.8125168
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2074102542",
+    "name": "Trạm thu phí (node/2074102542)",
+    "coordinates": {
+      "longitude": 106.663255,
+      "latitude": 10.8146623
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2074102558",
+    "name": "Trạm thu phí (node/2074102558)",
+    "coordinates": {
+      "longitude": 106.6648086,
+      "latitude": 10.8135766
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2174037722",
+    "name": "Trạm thu phí (node/2174037722)",
+    "coordinates": {
+      "longitude": 106.5191774,
+      "latitude": 20.9647732
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2209604823",
+    "name": "Trạm thu phí (node/2209604823)",
+    "coordinates": {
+      "longitude": 106.6153129,
+      "latitude": 10.6959362
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2211069344",
+    "name": "Trạm thu phí (node/2211069344)",
+    "coordinates": {
+      "longitude": 106.6155028,
+      "latitude": 10.6952531
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2214428847",
+    "name": "Trạm thu phí (node/2214428847)",
+    "coordinates": {
+      "longitude": 106.4734695,
+      "latitude": 10.6560309
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2214428862",
+    "name": "Trạm thu phí (node/2214428862)",
+    "coordinates": {
+      "longitude": 106.4735727,
+      "latitude": 10.6561111
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2214455546",
+    "name": "Trạm thu phí (node/2214455546)",
+    "coordinates": {
+      "longitude": 106.5574652,
+      "latitude": 10.6815911
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2217852581",
+    "name": "Trạm thu phí (node/2217852581)",
+    "coordinates": {
+      "longitude": 106.7596401,
+      "latitude": 10.8239097
+    },
+    "charge": 77200
+  },
+  {
+    "id": "node/2237820586",
+    "name": "Trạm thu phí (node/2237820586)",
+    "coordinates": {
+      "longitude": 108.2286605,
+      "latitude": 15.930717
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2241417025",
+    "name": "Trạm thu phí (node/2241417025)",
+    "coordinates": {
+      "longitude": 106.5967481,
+      "latitude": 10.7949803
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2241417026",
+    "name": "Trạm thu phí (node/2241417026)",
+    "coordinates": {
+      "longitude": 106.5965273,
+      "latitude": 10.7950209
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2256599102",
+    "name": "Trạm thu phí Tân Kỳ Tân Quý",
+    "coordinates": {
+      "longitude": 106.5958578,
+      "latitude": 10.7897982
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2274992956",
+    "name": "Trạm thu phí (node/2274992956)",
+    "coordinates": {
+      "longitude": 106.7646709,
+      "latitude": 10.7601664
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2326748213",
+    "name": "Trạm thu phí (node/2326748213)",
+    "coordinates": {
+      "longitude": 105.9385946,
+      "latitude": 20.6479864
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2326748231",
+    "name": "Trạm thu phí (node/2326748231)",
+    "coordinates": {
+      "longitude": 105.9379204,
+      "latitude": 20.6474964
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2326748263",
+    "name": "Trạm thu phí (node/2326748263)",
+    "coordinates": {
+      "longitude": 105.938507,
+      "latitude": 20.645327
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2331829839",
+    "name": "Trạm thu phí (node/2331829839)",
+    "coordinates": {
+      "longitude": 106.6633945,
+      "latitude": 10.8141292
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2438637061",
+    "name": "Trạm thu phí (node/2438637061)",
+    "coordinates": {
+      "longitude": 107.0965575,
+      "latitude": 10.501081
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2488973632",
+    "name": "Trạm thu phí (node/2488973632)",
+    "coordinates": {
+      "longitude": 106.5727889,
+      "latitude": 20.9085661
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2501412720",
+    "name": "Trạm thu phí (node/2501412720)",
+    "coordinates": {
+      "longitude": 108.1149868,
+      "latitude": 12.6641869
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2501412741",
+    "name": "Trạm thu phí (node/2501412741)",
+    "coordinates": {
+      "longitude": 108.1149466,
+      "latitude": 12.6643402
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2581153384",
+    "name": "Trạm thu phí Mỹ Lộc",
+    "coordinates": {
+      "longitude": 106.1197819,
+      "latitude": 20.4472938
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2581153386",
+    "name": "Trạm thu phí Mỹ Lộc",
+    "coordinates": {
+      "longitude": 106.1197806,
+      "latitude": 20.4474904
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2592830364",
+    "name": "Trạm thu phí (node/2592830364)",
+    "coordinates": {
+      "longitude": 106.8518784,
+      "latitude": 10.7859953
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2592845362",
+    "name": "Trạm thu phí (node/2592845362)",
+    "coordinates": {
+      "longitude": 106.8518841,
+      "latitude": 10.7856778
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2645562974",
+    "name": "Trạm thu phí (node/2645562974)",
+    "coordinates": {
+      "longitude": 106.7757823,
+      "latitude": 10.6652861
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2664649961",
+    "name": "Trạm Thu Phí Thân Cửu Nghĩa",
+    "coordinates": {
+      "longitude": 106.3157215,
+      "latitude": 10.4311502
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2664649964",
+    "name": "Trạm Thu Phí Thân Cửu Nghĩa",
+    "coordinates": {
+      "longitude": 106.315611,
+      "latitude": 10.4310516
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2683778173",
+    "name": "Trạm thu phí (node/2683778173)",
+    "coordinates": {
+      "longitude": 106.6658016,
+      "latitude": 10.8158574
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2941425658",
+    "name": "Trạm thu phí (node/2941425658)",
+    "coordinates": {
+      "longitude": 106.7872132,
+      "latitude": 10.8909439
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2941435745",
+    "name": "Trạm thu phí (node/2941435745)",
+    "coordinates": {
+      "longitude": 106.7870868,
+      "latitude": 10.8909831
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2947312657",
+    "name": "Trạm thu phí (node/2947312657)",
+    "coordinates": {
+      "longitude": 106.82463,
+      "latitude": 10.576383
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/2976056988",
+    "name": "Trạm thu phí (node/2976056988)",
+    "coordinates": {
+      "longitude": 106.9617237,
+      "latitude": 10.7656604
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3008931528",
+    "name": "Trạm thu phí (node/3008931528)",
+    "coordinates": {
+      "longitude": 105.6060753,
+      "latitude": 21.3572515
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3008944938",
+    "name": "Trạm thu phí (node/3008944938)",
+    "coordinates": {
+      "longitude": 105.6061728,
+      "latitude": 21.3573221
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3182308427",
+    "name": "Trạm thu phí (node/3182308427)",
+    "coordinates": {
+      "longitude": 106.5912505,
+      "latitude": 10.7688956
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3290081450",
+    "name": "Trạm thu phí (node/3290081450)",
+    "coordinates": {
+      "longitude": 106.8255043,
+      "latitude": 11.3881657
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3290081451",
+    "name": "Trạm thu phí (node/3290081451)",
+    "coordinates": {
+      "longitude": 106.8256837,
+      "latitude": 11.3881176
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3499283800",
+    "name": "Trạm thu phí (node/3499283800)",
+    "coordinates": {
+      "longitude": 106.2271636,
+      "latitude": 17.5297072
+    },
+    "charge": 250000
+  },
+  {
+    "id": "node/3516472469",
+    "name": "Trạm thu phí (node/3516472469)",
+    "coordinates": {
+      "longitude": 107.1500252,
+      "latitude": 16.7852036
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3516472470",
+    "name": "Trạm thu phí (node/3516472470)",
+    "coordinates": {
+      "longitude": 107.1500815,
+      "latitude": 16.7852783
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3670321715",
+    "name": "Trạm thu phí (node/3670321715)",
+    "coordinates": {
+      "longitude": 109.1696728,
+      "latitude": 12.2681676
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3878471036",
+    "name": "Trạm thu phí (node/3878471036)",
+    "coordinates": {
+      "longitude": 106.5230908,
+      "latitude": 20.7991026
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3878471037",
+    "name": "Trạm thu phí (node/3878471037)",
+    "coordinates": {
+      "longitude": 106.5228559,
+      "latitude": 20.7992782
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3945869699",
+    "name": "Trạm thu phí (node/3945869699)",
+    "coordinates": {
+      "longitude": 106.3723292,
+      "latitude": 10.5472998
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/3992131737",
+    "name": "Trạm thu phí (node/3992131737)",
+    "coordinates": {
+      "longitude": 105.3300138,
+      "latitude": 21.3904881
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4083168857",
+    "name": "Trạm Thu Phí Ninh An (Ninh Lộc)",
+    "coordinates": {
+      "longitude": 109.12057,
+      "latitude": 12.4441615
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4086614472",
+    "name": "Trạm Thu Phí Cam Thịnh",
+    "coordinates": {
+      "longitude": 109.1085785,
+      "latitude": 11.8724209
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4094748407",
+    "name": "Trạm thu phí (node/4094748407)",
+    "coordinates": {
+      "longitude": 106.7253864,
+      "latitude": 11.2218203
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4094748408",
+    "name": "Trạm thu phí (node/4094748408)",
+    "coordinates": {
+      "longitude": 106.725268,
+      "latitude": 11.2218992
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4122435683",
+    "name": "Trạm thu phí số 2, quốc lộ 51",
+    "coordinates": {
+      "longitude": 106.9968933,
+      "latitude": 10.7240267
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4122435687",
+    "name": "Trạm thu phí số 2, quốc lộ 51",
+    "coordinates": {
+      "longitude": 106.9975989,
+      "latitude": 10.7229798
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4122435989",
+    "name": "Trạm thu phí số 2, quốc lộ 51",
+    "coordinates": {
+      "longitude": 106.9970077,
+      "latitude": 10.7240833
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4585001580",
+    "name": "Trạm thu phí (node/4585001580)",
+    "coordinates": {
+      "longitude": 106.3484549,
+      "latitude": 10.3147373
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4686546644",
+    "name": "Trạm thu phí (node/4686546644)",
+    "coordinates": {
+      "longitude": 106.0278676,
+      "latitude": 20.8500515
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4780704122",
+    "name": "Trạm thu phí",
+    "coordinates": {
+      "longitude": 106.0124822,
+      "latitude": 20.949375
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4910831731",
+    "name": "Trạm thu phí (node/4910831731)",
+    "coordinates": {
+      "longitude": 105.4492303,
+      "latitude": 21.2945189
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4910831754",
+    "name": "Trạm thu phí (node/4910831754)",
+    "coordinates": {
+      "longitude": 105.449371,
+      "latitude": 21.2947056
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4911100479",
+    "name": "Trạm thu phí (node/4911100479)",
+    "coordinates": {
+      "longitude": 106.7239074,
+      "latitude": 20.8243644
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4911856190",
+    "name": "Trạm thu phí Phù Ninh",
+    "coordinates": {
+      "longitude": 105.3299765,
+      "latitude": 21.3905436
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4917239865",
+    "name": "Trạm Thu phí Km 6 Đường cao tốc Hà Nội - Lào Cai",
+    "coordinates": {
+      "longitude": 105.7395051,
+      "latitude": 21.2525403
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4917239874",
+    "name": "Trạm thu phí Việt Trì",
+    "coordinates": {
+      "longitude": 105.3801266,
+      "latitude": 21.3653583
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4948010555",
+    "name": "Trạm thu phí (node/4948010555)",
+    "coordinates": {
+      "longitude": 105.3164537,
+      "latitude": 23.3628181
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4965039224",
+    "name": "Trạm thu phí Việt Trì",
+    "coordinates": {
+      "longitude": 105.3802266,
+      "latitude": 21.3653624
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/4999564889",
+    "name": "Trạm thu phí (node/4999564889)",
+    "coordinates": {
+      "longitude": 105.9391562,
+      "latitude": 20.6457474
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5003536530",
+    "name": "Trạm thu phí (node/5003536530)",
+    "coordinates": {
+      "longitude": 104.005635,
+      "latitude": 10.1601833
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5003536551",
+    "name": "Trạm thu phí (node/5003536551)",
+    "coordinates": {
+      "longitude": 105.6487572,
+      "latitude": 10.1117761
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5018391215",
+    "name": "Trạm thu phí (node/5018391215)",
+    "coordinates": {
+      "longitude": 105.6810781,
+      "latitude": 21.2382866
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5110961230",
+    "name": "Trạm thu phí (node/5110961230)",
+    "coordinates": {
+      "longitude": 108.3352017,
+      "latitude": 11.8242855
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5346500506",
+    "name": "Trạm thu phí (node/5346500506)",
+    "coordinates": {
+      "longitude": 106.3722387,
+      "latitude": 10.5473808
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5589299568",
+    "name": "Trạm thu phí (node/5589299568)",
+    "coordinates": {
+      "longitude": 108.2287068,
+      "latitude": 15.9303724
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5599264336",
+    "name": "Trạm thu phí (node/5599264336)",
+    "coordinates": {
+      "longitude": 106.7887897,
+      "latitude": 10.7581373
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5606335895",
+    "name": "Trạm thu phí (node/5606335895)",
+    "coordinates": {
+      "longitude": 106.9564618,
+      "latitude": 10.7657864
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5606336350",
+    "name": "Trạm thu phí (node/5606336350)",
+    "coordinates": {
+      "longitude": 106.9566699,
+      "latitude": 10.7652221
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5610214589",
+    "name": "Trạm thu phí (node/5610214589)",
+    "coordinates": {
+      "longitude": 107.3928594,
+      "latitude": 21.0824616
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5610215373",
+    "name": "Trạm thu phí (node/5610215373)",
+    "coordinates": {
+      "longitude": 107.3928756,
+      "latitude": 21.0823378
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5677851484",
+    "name": "Trạm thu phí (node/5677851484)",
+    "coordinates": {
+      "longitude": 105.9716479,
+      "latitude": 20.9317072
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5677851485",
+    "name": "Trạm thu phí (node/5677851485)",
+    "coordinates": {
+      "longitude": 105.9712821,
+      "latitude": 20.9315393
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5860950311",
+    "name": "Trạm thu phí (node/5860950311)",
+    "coordinates": {
+      "longitude": 106.9894039,
+      "latitude": 20.9168966
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5926090521",
+    "name": "Trạm thu phí Km 93+160 Bắc Giang - Lạng Sơn",
+    "coordinates": {
+      "longitude": 106.2957819,
+      "latitude": 21.4570079
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5930290765",
+    "name": "Trạm thu phí (node/5930290765)",
+    "coordinates": {
+      "longitude": 106.2943524,
+      "latitude": 20.8566592
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5930291357",
+    "name": "Trạm thu phí (node/5930291357)",
+    "coordinates": {
+      "longitude": 106.2943903,
+      "latitude": 20.8569034
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5952153100",
+    "name": "Trạm thu phí Quảng Ngãi - Đà Nẵng",
+    "coordinates": {
+      "longitude": 108.7576174,
+      "latitude": 15.1094579
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/5964362021",
+    "name": "Trạm thu phí (node/5964362021)",
+    "coordinates": {
+      "longitude": 106.9619405,
+      "latitude": 10.7650961
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6047646035",
+    "name": "Trạm thu phí (node/6047646035)",
+    "coordinates": {
+      "longitude": 109.2415647,
+      "latitude": 13.3651687
+    },
+    "charge": 10000
+  },
+  {
+    "id": "node/6221325013",
+    "name": "Trạm thu phí (node/6221325013)",
+    "coordinates": {
+      "longitude": 107.3535672,
+      "latitude": 21.0973857
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6221325028",
+    "name": "Trạm thu phí (node/6221325028)",
+    "coordinates": {
+      "longitude": 107.3534506,
+      "latitude": 21.09732
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6221327319",
+    "name": "Trạm thu phí (node/6221327319)",
+    "coordinates": {
+      "longitude": 106.965994,
+      "latitude": 20.9745424
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6221327320",
+    "name": "Trạm thu phí (node/6221327320)",
+    "coordinates": {
+      "longitude": 106.9661393,
+      "latitude": 20.9744979
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6347268130",
+    "name": "Trạm thu phí Đại Yên",
+    "coordinates": {
+      "longitude": 106.9033602,
+      "latitude": 20.9864369
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6385048398",
+    "name": "Trạm thu phí (node/6385048398)",
+    "coordinates": {
+      "longitude": 106.7126992,
+      "latitude": 20.7707497
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6385048421",
+    "name": "Trạm thu phí (node/6385048421)",
+    "coordinates": {
+      "longitude": 106.712799,
+      "latitude": 20.7705109
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6403707402",
+    "name": "Trạm thu phí (node/6403707402)",
+    "coordinates": {
+      "longitude": 106.2764769,
+      "latitude": 21.1167376
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6425303961",
+    "name": "Trạm thu phí (node/6425303961)",
+    "coordinates": {
+      "longitude": 107.1641296,
+      "latitude": 10.9182265
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6425303962",
+    "name": "Trạm thu phí (node/6425303962)",
+    "coordinates": {
+      "longitude": 107.1639096,
+      "latitude": 10.9182713
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6425378444",
+    "name": "Trạm Thu Phí Pháp Vân",
+    "coordinates": {
+      "longitude": 105.8615521,
+      "latitude": 20.9075965
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6425386072",
+    "name": "Trạm thu phí (node/6425386072)",
+    "coordinates": {
+      "longitude": 105.9073074,
+      "latitude": 20.7738479
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6425386073",
+    "name": "Trạm thu phí (node/6425386073)",
+    "coordinates": {
+      "longitude": 105.9077222,
+      "latitude": 20.7740577
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6425386074",
+    "name": "Trạm thu phí (node/6425386074)",
+    "coordinates": {
+      "longitude": 105.9087955,
+      "latitude": 20.7715962
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6425386075",
+    "name": "Trạm thu phí (node/6425386075)",
+    "coordinates": {
+      "longitude": 105.9092035,
+      "latitude": 20.7717956
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6427220541",
+    "name": "Trạm thu phí (node/6427220541)",
+    "coordinates": {
+      "longitude": 107.1649089,
+      "latitude": 21.0484647
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6427220542",
+    "name": "Trạm thu phí (node/6427220542)",
+    "coordinates": {
+      "longitude": 107.1647073,
+      "latitude": 21.04863
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6524566171",
+    "name": "Trạm thu phí (node/6524566171)",
+    "coordinates": {
+      "longitude": 108.203991,
+      "latitude": 16.0581191
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6539200010",
+    "name": "Trạm thu phí (node/6539200010)",
+    "coordinates": {
+      "longitude": 105.7868412,
+      "latitude": 21.2179723
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554443561",
+    "name": "Trạm Thu phí Km 6 Đường cao tốc Hà Nội - Lào Cai",
+    "coordinates": {
+      "longitude": 105.7396848,
+      "latitude": 21.2528305
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554465772",
+    "name": "Trạm thu phí (node/6554465772)",
+    "coordinates": {
+      "longitude": 105.4639735,
+      "latitude": 21.3551449
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554465773",
+    "name": "Trạm thu phí (node/6554465773)",
+    "coordinates": {
+      "longitude": 105.4639686,
+      "latitude": 21.3550336
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554485169",
+    "name": "Trạm thu phí (node/6554485169)",
+    "coordinates": {
+      "longitude": 105.1233753,
+      "latitude": 21.4388506
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554485170",
+    "name": "Trạm thu phí (node/6554485170)",
+    "coordinates": {
+      "longitude": 105.1234126,
+      "latitude": 21.438763
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554530141",
+    "name": "IC11",
+    "coordinates": {
+      "longitude": 104.9725923,
+      "latitude": 21.5332003
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554701337",
+    "name": "Trạm thu phí (node/6554701337)",
+    "coordinates": {
+      "longitude": 104.1060012,
+      "latitude": 22.3433682
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554701338",
+    "name": "Trạm thu phí (node/6554701338)",
+    "coordinates": {
+      "longitude": 104.1061048,
+      "latitude": 22.3432822
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6554703289",
+    "name": "IC16",
+    "coordinates": {
+      "longitude": 104.3437083,
+      "latitude": 22.1527835
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6563222996",
+    "name": "Trạm thu phí (node/6563222996)",
+    "coordinates": {
+      "longitude": 105.4040101,
+      "latitude": 21.2855349
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6602333959",
+    "name": "Trạm thu phí (node/6602333959)",
+    "coordinates": {
+      "longitude": 109.3658648,
+      "latitude": 12.9032381
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6611106749",
+    "name": "Trạm thu phí (node/6611106749)",
+    "coordinates": {
+      "longitude": 106.04903,
+      "latitude": 20.6588427
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6699888742",
+    "name": "Trạm thu phí (node/6699888742)",
+    "coordinates": {
+      "longitude": 109.0316748,
+      "latitude": 14.7315457
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6754258686",
+    "name": "Trạm thu phí (node/6754258686)",
+    "coordinates": {
+      "longitude": 106.5910343,
+      "latitude": 10.7689125
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6761364760",
+    "name": "Trạm thu phí (node/6761364760)",
+    "coordinates": {
+      "longitude": 106.4511059,
+      "latitude": 17.8901553
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6772512921",
+    "name": "Trạm thu phí (node/6772512921)",
+    "coordinates": {
+      "longitude": 104.0055341,
+      "latitude": 10.1602861
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6775351396",
+    "name": "Trạm thu phí Xa lộ Hà Nội",
+    "coordinates": {
+      "longitude": 106.7579319,
+      "latitude": 10.8190145
+    },
+    "charge": 77200
+  },
+  {
+    "id": "node/6837952271",
+    "name": "Trạm thu phí (node/6837952271)",
+    "coordinates": {
+      "longitude": 106.6277949,
+      "latitude": 21.6867144
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6837952272",
+    "name": "Trạm thu phí (node/6837952272)",
+    "coordinates": {
+      "longitude": 106.6277606,
+      "latitude": 21.6868213
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6837952502",
+    "name": "Trạm thu phí (node/6837952502)",
+    "coordinates": {
+      "longitude": 106.371475,
+      "latitude": 21.4910626
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6837952528",
+    "name": "Trạm thu phí (node/6837952528)",
+    "coordinates": {
+      "longitude": 106.3714743,
+      "latitude": 21.4910087
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6837953118",
+    "name": "Trạm thu phí (node/6837953118)",
+    "coordinates": {
+      "longitude": 106.3022497,
+      "latitude": 21.3891101
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6837953137",
+    "name": "Trạm thu phí (node/6837953137)",
+    "coordinates": {
+      "longitude": 106.3021888,
+      "latitude": 21.3892342
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6837953446",
+    "name": "Trạm thu phí (node/6837953446)",
+    "coordinates": {
+      "longitude": 106.2590058,
+      "latitude": 21.3160293
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6837953448",
+    "name": "Trạm thu phí (node/6837953448)",
+    "coordinates": {
+      "longitude": 106.2590521,
+      "latitude": 21.3159232
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6838027391",
+    "name": "Trạm thu phí (node/6838027391)",
+    "coordinates": {
+      "longitude": 106.5586282,
+      "latitude": 21.6206399
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6838027406",
+    "name": "Trạm thu phí (node/6838027406)",
+    "coordinates": {
+      "longitude": 106.5587157,
+      "latitude": 21.6205575
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6856306592",
+    "name": "Trạm thu phí (node/6856306592)",
+    "coordinates": {
+      "longitude": 108.2051379,
+      "latitude": 16.0506526
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6856306593",
+    "name": "Trạm thu phí (node/6856306593)",
+    "coordinates": {
+      "longitude": 108.2051232,
+      "latitude": 16.0507618
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6856313488",
+    "name": "Trạm thu phí (node/6856313488)",
+    "coordinates": {
+      "longitude": 108.2040213,
+      "latitude": 16.057997
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6856394511",
+    "name": "Trạm thu phí (node/6856394511)",
+    "coordinates": {
+      "longitude": 109.21359,
+      "latitude": 12.0115143
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6856394512",
+    "name": "Trạm thu phí (node/6856394512)",
+    "coordinates": {
+      "longitude": 109.2136344,
+      "latitude": 12.0116879
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6856403698",
+    "name": "Trạm thu phí (node/6856403698)",
+    "coordinates": {
+      "longitude": 106.7910357,
+      "latitude": 10.7514963
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859352789",
+    "name": "Trạm thu phí (node/6859352789)",
+    "coordinates": {
+      "longitude": 106.6640809,
+      "latitude": 10.8123742
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859528658",
+    "name": "Trạm Thu Phí Trảng Bom",
+    "coordinates": {
+      "longitude": 107.057473,
+      "latitude": 10.9454772
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859528659",
+    "name": "Trạm Thu Phí Trảng Bom",
+    "coordinates": {
+      "longitude": 107.0574564,
+      "latitude": 10.9453071
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859549566",
+    "name": "Trạm thu phí (node/6859549566)",
+    "coordinates": {
+      "longitude": 106.7142686,
+      "latitude": 10.9007478
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859549567",
+    "name": "Trạm thu phí (node/6859549567)",
+    "coordinates": {
+      "longitude": 106.7142781,
+      "latitude": 10.9008242
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859613337",
+    "name": "Trạm thu phí (node/6859613337)",
+    "coordinates": {
+      "longitude": 106.701005,
+      "latitude": 10.8885757
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859613339",
+    "name": "Trạm thu phí (node/6859613339)",
+    "coordinates": {
+      "longitude": 106.7007135,
+      "latitude": 10.888732
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859696803",
+    "name": "Trạm thu phí Tân Phú",
+    "coordinates": {
+      "longitude": 107.5248247,
+      "latitude": 11.3595757
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6859696804",
+    "name": "Trạm thu phí Tân Phú",
+    "coordinates": {
+      "longitude": 107.5246825,
+      "latitude": 11.3596559
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860166455",
+    "name": "Trạm Thu Phí Phú Bài",
+    "coordinates": {
+      "longitude": 107.7249504,
+      "latitude": 16.3703154
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860231502",
+    "name": "Trạm Thu Phí Hải Vân",
+    "coordinates": {
+      "longitude": 108.0845968,
+      "latitude": 16.2287398
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860284191",
+    "name": "Trạm thu phí (node/6860284191)",
+    "coordinates": {
+      "longitude": 108.5185122,
+      "latitude": 15.5486334
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860284192",
+    "name": "Trạm thu phí (node/6860284192)",
+    "coordinates": {
+      "longitude": 108.5184263,
+      "latitude": 15.5485524
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860315447",
+    "name": "Trạm thu phí (node/6860315447)",
+    "coordinates": {
+      "longitude": 108.8396307,
+      "latitude": 15.0635218
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860315448",
+    "name": "Trạm thu phí (node/6860315448)",
+    "coordinates": {
+      "longitude": 108.8395454,
+      "latitude": 15.0634678
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860612354",
+    "name": "Trạm Thu Phí Ninh An (Ninh Lộc)",
+    "coordinates": {
+      "longitude": 109.1206085,
+      "latitude": 12.4444635
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860620361",
+    "name": "Trạm thu phí (node/6860620361)",
+    "coordinates": {
+      "longitude": 109.3656776,
+      "latitude": 12.9033572
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860674126",
+    "name": "Trạm thu phí (node/6860674126)",
+    "coordinates": {
+      "longitude": 108.8811639,
+      "latitude": 11.3736043
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6860674132",
+    "name": "Trạm thu phí (node/6860674132)",
+    "coordinates": {
+      "longitude": 108.8810689,
+      "latitude": 11.3736401
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6862997895",
+    "name": "Trạm thu phí (node/6862997895)",
+    "coordinates": {
+      "longitude": 106.0921856,
+      "latitude": 21.0801544
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6862997896",
+    "name": "Trạm thu phí (node/6862997896)",
+    "coordinates": {
+      "longitude": 106.0921427,
+      "latitude": 21.0800251
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6863294802",
+    "name": "Trạm thu phí (node/6863294802)",
+    "coordinates": {
+      "longitude": 106.2766241,
+      "latitude": 21.1166155
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6864061670",
+    "name": "Trạm thu phí (node/6864061670)",
+    "coordinates": {
+      "longitude": 106.5080382,
+      "latitude": 20.7766163
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6876788609",
+    "name": "IC11",
+    "coordinates": {
+      "longitude": 104.9725085,
+      "latitude": 21.5330646
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6876859119",
+    "name": "IC14",
+    "coordinates": {
+      "longitude": 104.6754089,
+      "latitude": 21.8783075
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6876859120",
+    "name": "IC14",
+    "coordinates": {
+      "longitude": 104.675479,
+      "latitude": 21.8782481
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6876877576",
+    "name": "IC16",
+    "coordinates": {
+      "longitude": 104.3435944,
+      "latitude": 22.1527449
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6877158308",
+    "name": "Trạm thu phí (node/6877158308)",
+    "coordinates": {
+      "longitude": 107.6977963,
+      "latitude": 16.3954671
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6877158309",
+    "name": "Trạm thu phí (node/6877158309)",
+    "coordinates": {
+      "longitude": 107.6977198,
+      "latitude": 16.3955304
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6877650786",
+    "name": "Trạm thu phí (node/6877650786)",
+    "coordinates": {
+      "longitude": 105.2309367,
+      "latitude": 21.4235569
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6877650787",
+    "name": "Trạm thu phí (node/6877650787)",
+    "coordinates": {
+      "longitude": 105.2310263,
+      "latitude": 21.4234855
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6880381075",
+    "name": "Trạm thu phí Hồng Vân",
+    "coordinates": {
+      "longitude": 105.8774653,
+      "latitude": 20.8719061
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6880381082",
+    "name": "Trạm thu phí Hồng Vân",
+    "coordinates": {
+      "longitude": 105.8775369,
+      "latitude": 20.8718622
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6880410841",
+    "name": "Trạm thu phí Hồng Vân",
+    "coordinates": {
+      "longitude": 105.8817723,
+      "latitude": 20.8687911
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6880410845",
+    "name": "Trạm thu phí Hồng Vân",
+    "coordinates": {
+      "longitude": 105.8817048,
+      "latitude": 20.8688588
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6880975494",
+    "name": "Trạm thu phí (node/6880975494)",
+    "coordinates": {
+      "longitude": 104.8903789,
+      "latitude": 21.6471946
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6880975506",
+    "name": "Trạm thu phí (node/6880975506)",
+    "coordinates": {
+      "longitude": 104.8909391,
+      "latitude": 21.6480643
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6880975513",
+    "name": "Trạm thu phí (node/6880975513)",
+    "coordinates": {
+      "longitude": 104.8922107,
+      "latitude": 21.6464124
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6880975514",
+    "name": "Trạm thu phí (node/6880975514)",
+    "coordinates": {
+      "longitude": 104.891303,
+      "latitude": 21.6457528
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6888345522",
+    "name": "Trạm Thu Phí Tuý Loan",
+    "coordinates": {
+      "longitude": 108.1628448,
+      "latitude": 15.972812
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6888345523",
+    "name": "Trạm Thu Phí Tuý Loan",
+    "coordinates": {
+      "longitude": 108.1626428,
+      "latitude": 15.9727514
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6950227536",
+    "name": "Trạm thu phí (node/6950227536)",
+    "coordinates": {
+      "longitude": 109.125348,
+      "latitude": 13.87137
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6950227543",
+    "name": "Trạm thu phí (node/6950227543)",
+    "coordinates": {
+      "longitude": 109.1254781,
+      "latitude": 13.8714475
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6970456533",
+    "name": "Trạm thu phí Bình Xuyên",
+    "coordinates": {
+      "longitude": 105.6693158,
+      "latitude": 21.2794075
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6970456534",
+    "name": "Trạm thu phí Bình Xuyên",
+    "coordinates": {
+      "longitude": 105.669186,
+      "latitude": 21.2792283
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/6971943639",
+    "name": "Trạm thu phí (node/6971943639)",
+    "coordinates": {
+      "longitude": 106.712629,
+      "latitude": 20.7709057
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7068599752",
+    "name": "Trạm Thu Phí An Sương - An Lạc",
+    "coordinates": {
+      "longitude": 106.6037945,
+      "latitude": 10.8245125
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7068599754",
+    "name": "Trạm Thu Phí An Sương - An Lạc",
+    "coordinates": {
+      "longitude": 106.6035679,
+      "latitude": 10.824756
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7192541661",
+    "name": "Trạm thu phí (node/7192541661)",
+    "coordinates": {
+      "longitude": 107.4210868,
+      "latitude": 21.1148292
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7192541662",
+    "name": "Trạm thu phí (node/7192541662)",
+    "coordinates": {
+      "longitude": 107.4210441,
+      "latitude": 21.1147349
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7283446755",
+    "name": "Trạm thu phí (node/7283446755)",
+    "coordinates": {
+      "longitude": 109.2059369,
+      "latitude": 12.2722441
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7311724609",
+    "name": "Trạm thu phí (node/7311724609)",
+    "coordinates": {
+      "longitude": 109.0686811,
+      "latitude": 12.5074461
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7635206016",
+    "name": "10k",
+    "coordinates": {
+      "longitude": 105.202745,
+      "latitude": 23.2260819
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7698662805",
+    "name": "Trạm thu phí (node/7698662805)",
+    "coordinates": {
+      "longitude": 108.8577157,
+      "latitude": 13.9444411
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7698662812",
+    "name": "Trạm thu phí (node/7698662812)",
+    "coordinates": {
+      "longitude": 108.857772,
+      "latitude": 13.944581
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7732944931",
+    "name": "Trạm thu phí (node/7732944931)",
+    "coordinates": {
+      "longitude": 107.9922075,
+      "latitude": 10.9159723
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7755579004",
+    "name": "Trạm thu phí (node/7755579004)",
+    "coordinates": {
+      "longitude": 107.9314366,
+      "latitude": 10.8752003
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7849693336",
+    "name": "Trạm thu phí (node/7849693336)",
+    "coordinates": {
+      "longitude": 106.305996,
+      "latitude": 17.6125267
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/7875122119",
+    "name": "Trạm thu phí (node/7875122119)",
+    "coordinates": {
+      "longitude": 108.1348872,
+      "latitude": 13.6629206
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8069201958",
+    "name": "Móng Cái Toll Plaza",
+    "coordinates": {
+      "longitude": 107.9499493,
+      "latitude": 21.5125208
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8069202011",
+    "name": "Móng Cái Toll Plaza",
+    "coordinates": {
+      "longitude": 107.949869,
+      "latitude": 21.5122934
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8073522078",
+    "name": "Trạm thu phí (node/8073522078)",
+    "coordinates": {
+      "longitude": 105.6694409,
+      "latitude": 18.7242133
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8201927996",
+    "name": "Trạm thu phí (node/8201927996)",
+    "coordinates": {
+      "longitude": 105.9597985,
+      "latitude": 21.0902067
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8344470069",
+    "name": "Trạm thu phí (node/8344470069)",
+    "coordinates": {
+      "longitude": 105.9126403,
+      "latitude": 20.7018741
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8344470071",
+    "name": "Trạm thu phí Đại Xuyên 2",
+    "coordinates": {
+      "longitude": 105.9125793,
+      "latitude": 20.7019552
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8344961329",
+    "name": "Trạm thu phí (node/8344961329)",
+    "coordinates": {
+      "longitude": 106.8439789,
+      "latitude": 11.0356465
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8425606875",
+    "name": "Trạm thu phí (node/8425606875)",
+    "coordinates": {
+      "longitude": 106.1091317,
+      "latitude": 18.2117841
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8425606889",
+    "name": "Trạm thu phí (node/8425606889)",
+    "coordinates": {
+      "longitude": 106.1091568,
+      "latitude": 18.211874
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8432045543",
+    "name": "Trạm thu phí (node/8432045543)",
+    "coordinates": {
+      "longitude": 109.017919,
+      "latitude": 14.3972637
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8432045544",
+    "name": "Trạm thu phí (node/8432045544)",
+    "coordinates": {
+      "longitude": 109.017788,
+      "latitude": 14.3971985
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8436783100",
+    "name": "Trạm thu phí (node/8436783100)",
+    "coordinates": {
+      "longitude": 109.208447,
+      "latitude": 13.349428
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8436783101",
+    "name": "Trạm thu phí (node/8436783101)",
+    "coordinates": {
+      "longitude": 109.2081907,
+      "latitude": 13.3491798
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8444445536",
+    "name": "Trạm thu phí (node/8444445536)",
+    "coordinates": {
+      "longitude": 104.1499467,
+      "latitude": 21.8009842
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8544582973",
+    "name": "Trạm thu phí (node/8544582973)",
+    "coordinates": {
+      "longitude": 106.712905,
+      "latitude": 20.7702235
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8579215313",
+    "name": "Trạm thu phí (node/8579215313)",
+    "coordinates": {
+      "longitude": 107.147378,
+      "latitude": 10.8390678
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8579215378",
+    "name": "Trạm thu phí (node/8579215378)",
+    "coordinates": {
+      "longitude": 107.1473592,
+      "latitude": 10.8388881
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8630371595",
+    "name": "Trạm thu phí (node/8630371595)",
+    "coordinates": {
+      "longitude": 106.9031914,
+      "latitude": 20.8043353
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8634026367",
+    "name": "Trạm thu phí (node/8634026367)",
+    "coordinates": {
+      "longitude": 105.4200583,
+      "latitude": 22.3534043
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8671472134",
+    "name": "Trạm thu phí (node/8671472134)",
+    "coordinates": {
+      "longitude": 105.713024,
+      "latitude": 10.0787375
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8675816002",
+    "name": "Trạm thu phí (node/8675816002)",
+    "coordinates": {
+      "longitude": 105.9311692,
+      "latitude": 9.6597016
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8819705000",
+    "name": "Trạm thu phí (node/8819705000)",
+    "coordinates": {
+      "longitude": 106.3482678,
+      "latitude": 10.314724
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8835625383",
+    "name": "Trạm thu phí (node/8835625383)",
+    "coordinates": {
+      "longitude": 105.7719992,
+      "latitude": 10.0053742
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8835625398",
+    "name": "Trạm thu phí (node/8835625398)",
+    "coordinates": {
+      "longitude": 105.7727931,
+      "latitude": 10.0059877
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8878196305",
+    "name": "Trạm thu phí (node/8878196305)",
+    "coordinates": {
+      "longitude": 106.9871462,
+      "latitude": 20.9926043
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8878196306",
+    "name": "Trạm thu phí (node/8878196306)",
+    "coordinates": {
+      "longitude": 106.9871676,
+      "latitude": 20.9926973
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/8938682367",
+    "name": "Trạm thu phí Tây Sơn",
+    "coordinates": {
+      "longitude": 108.8577499,
+      "latitude": 13.944512
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9034549651",
+    "name": "Trạm thu phí (node/9034549651)",
+    "coordinates": {
+      "longitude": 105.7912223,
+      "latitude": 21.2156965
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9034549652",
+    "name": "Trạm thu phí (node/9034549652)",
+    "coordinates": {
+      "longitude": 105.7905498,
+      "latitude": 21.2157397
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9034549653",
+    "name": "Trạm thu phí (node/9034549653)",
+    "coordinates": {
+      "longitude": 105.7899262,
+      "latitude": 21.2158679
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9170756559",
+    "name": "Trạm Thu phí Km 286+397 Quốc Lộ 1A",
+    "coordinates": {
+      "longitude": 105.8514196,
+      "latitude": 20.1247549
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9170756560",
+    "name": "Trạm Thu phí Km 286+397 Quốc Lộ 1A",
+    "coordinates": {
+      "longitude": 105.8516357,
+      "latitude": 20.1245796
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9177681180",
+    "name": "Trạm thu phí Hoàng Mai",
+    "coordinates": {
+      "longitude": 105.7240251,
+      "latitude": 19.3018712
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9177681181",
+    "name": "Trạm thu phí Hoàng Mai",
+    "coordinates": {
+      "longitude": 105.72435,
+      "latitude": 19.301891
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9196084738",
+    "name": "Trạm thu phí (node/9196084738)",
+    "coordinates": {
+      "longitude": 106.9130529,
+      "latitude": 11.0283015
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9196802342",
+    "name": "Trạm thu phí (node/9196802342)",
+    "coordinates": {
+      "longitude": 106.0606015,
+      "latitude": 10.4102979
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9201409503",
+    "name": "Trạm thu phí (node/9201409503)",
+    "coordinates": {
+      "longitude": 106.6174263,
+      "latitude": 11.5698175
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9201409504",
+    "name": "Trạm thu phí (node/9201409504)",
+    "coordinates": {
+      "longitude": 106.6173003,
+      "latitude": 11.5698274
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9201724260",
+    "name": "Trạm thu phí (node/9201724260)",
+    "coordinates": {
+      "longitude": 106.6277387,
+      "latitude": 11.363966
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9201724261",
+    "name": "Trạm thu phí (node/9201724261)",
+    "coordinates": {
+      "longitude": 106.6276194,
+      "latitude": 11.3638915
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9244734581",
+    "name": "Trạm thu phí (node/9244734581)",
+    "coordinates": {
+      "longitude": 105.7995625,
+      "latitude": 21.214507
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9249544956",
+    "name": "Trạm thu phí (node/9249544956)",
+    "coordinates": {
+      "longitude": 106.9574637,
+      "latitude": 10.7650301
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9290026136",
+    "name": "Trạm thu phí (node/9290026136)",
+    "coordinates": {
+      "longitude": 106.8494275,
+      "latitude": 10.9767977
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9301612560",
+    "name": "Trạm thu phí (node/9301612560)",
+    "coordinates": {
+      "longitude": 106.7712217,
+      "latitude": 10.9739408
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9301612561",
+    "name": "Trạm thu phí (node/9301612561)",
+    "coordinates": {
+      "longitude": 106.7712123,
+      "latitude": 10.9740108
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9301617876",
+    "name": "Trạm thu phí (node/9301617876)",
+    "coordinates": {
+      "longitude": 106.8492494,
+      "latitude": 10.9770927
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9315592460",
+    "name": "Trạm thu phí (node/9315592460)",
+    "coordinates": {
+      "longitude": 106.6018021,
+      "latitude": 10.8251677
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9315592461",
+    "name": "Trạm thu phí (node/9315592461)",
+    "coordinates": {
+      "longitude": 106.6017677,
+      "latitude": 10.825018
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9322484527",
+    "name": "Trạm thu phí (node/9322484527)",
+    "coordinates": {
+      "longitude": 106.7448961,
+      "latitude": 10.9779259
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9322484528",
+    "name": "Trạm thu phí (node/9322484528)",
+    "coordinates": {
+      "longitude": 106.7448845,
+      "latitude": 10.9778362
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9326222155",
+    "name": "Trạm thu phí (node/9326222155)",
+    "coordinates": {
+      "longitude": 106.7910406,
+      "latitude": 10.9076733
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9326222156",
+    "name": "Trạm thu phí (node/9326222156)",
+    "coordinates": {
+      "longitude": 106.7910083,
+      "latitude": 10.9075825
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9329719956",
+    "name": "Trạm thu phí (node/9329719956)",
+    "coordinates": {
+      "longitude": 106.2974669,
+      "latitude": 10.0199058
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9329863073",
+    "name": "Trạm Thu Phí Thân Cửu Nghĩa",
+    "coordinates": {
+      "longitude": 106.3150316,
+      "latitude": 10.4316378
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9329863076",
+    "name": "Trạm thu phí (node/9329863076)",
+    "coordinates": {
+      "longitude": 106.3162234,
+      "latitude": 10.4306929
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9342995380",
+    "name": "Trạm thu phí (node/9342995380)",
+    "coordinates": {
+      "longitude": 106.5832998,
+      "latitude": 11.7228117
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9342995387",
+    "name": "Trạm thu phí (node/9342995387)",
+    "coordinates": {
+      "longitude": 106.5831769,
+      "latitude": 11.7227613
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9369335527",
+    "name": "Trạm thu phí (node/9369335527)",
+    "coordinates": {
+      "longitude": 106.8074201,
+      "latitude": 10.7915328
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9369335528",
+    "name": "Trạm thu phí (node/9369335528)",
+    "coordinates": {
+      "longitude": 106.8075178,
+      "latitude": 10.7915684
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9381034606",
+    "name": "Trạm thu phí (node/9381034606)",
+    "coordinates": {
+      "longitude": 105.7403448,
+      "latitude": 9.9729232
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9381034607",
+    "name": "Trạm thu phí (node/9381034607)",
+    "coordinates": {
+      "longitude": 105.740451,
+      "latitude": 9.9728657
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9381053362",
+    "name": "Trạm thu phí (node/9381053362)",
+    "coordinates": {
+      "longitude": 106.0607232,
+      "latitude": 10.4100881
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9455283274",
+    "name": "Trạm thu phí (node/9455283274)",
+    "coordinates": {
+      "longitude": 105.4858827,
+      "latitude": 10.3174888
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9507817971",
+    "name": "Trạm thu phí (node/9507817971)",
+    "coordinates": {
+      "longitude": 106.9253921,
+      "latitude": 10.8605483
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9507817972",
+    "name": "Trạm thu phí (node/9507817972)",
+    "coordinates": {
+      "longitude": 106.9256107,
+      "latitude": 10.8606723
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9524153629",
+    "name": "Trạm thu phí Cầu Bạch Đằng",
+    "coordinates": {
+      "longitude": 106.7846385,
+      "latitude": 20.8629514
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9524153630",
+    "name": "Trạm thu phí Cầu Bạch Đằng",
+    "coordinates": {
+      "longitude": 106.7849718,
+      "latitude": 20.8627362
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9561565207",
+    "name": "Trạm thu phí (node/9561565207)",
+    "coordinates": {
+      "longitude": 105.3260126,
+      "latitude": 21.2432357
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9561565208",
+    "name": "Trạm thu phí (node/9561565208)",
+    "coordinates": {
+      "longitude": 105.3260618,
+      "latitude": 21.243347
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9697403773",
+    "name": "Trạm thu phí (node/9697403773)",
+    "coordinates": {
+      "longitude": 106.5596307,
+      "latitude": 10.6617481
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9697403778",
+    "name": "Trạm thu phí (node/9697403778)",
+    "coordinates": {
+      "longitude": 106.5592143,
+      "latitude": 10.661278
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9754127695",
+    "name": "Trạm thu phí (node/9754127695)",
+    "coordinates": {
+      "longitude": 106.9229737,
+      "latitude": 10.7687073
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9754127696",
+    "name": "Trạm thu phí (node/9754127696)",
+    "coordinates": {
+      "longitude": 106.9229147,
+      "latitude": 10.7688273
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9785820372",
+    "name": "Trạm thu phí (node/9785820372)",
+    "coordinates": {
+      "longitude": 106.8996677,
+      "latitude": 11.0236529
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9865004497",
+    "name": "Trạm thu phí Mỹ Yên",
+    "coordinates": {
+      "longitude": 106.5493713,
+      "latitude": 10.6699271
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9865004498",
+    "name": "Trạm thu phí (node/9865004498)",
+    "coordinates": {
+      "longitude": 106.5491571,
+      "latitude": 10.6697264
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9865004499",
+    "name": "Trạm thu phí (node/9865004499)",
+    "coordinates": {
+      "longitude": 106.5642235,
+      "latitude": 10.6578559
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9865004504",
+    "name": "Trạm thu phí (node/9865004504)",
+    "coordinates": {
+      "longitude": 106.5645736,
+      "latitude": 10.6584034
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9921799660",
+    "name": "Trạm thu phí Cầu 110 (Chư Pưh)",
+    "coordinates": {
+      "longitude": 108.092977,
+      "latitude": 13.4136606
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9921799661",
+    "name": "Trạm thu phí (node/9921799661)",
+    "coordinates": {
+      "longitude": 108.092824,
+      "latitude": 13.4135311
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9934993387",
+    "name": "Trạm thu phí (node/9934993387)",
+    "coordinates": {
+      "longitude": 106.0280653,
+      "latitude": 20.8497471
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/9945302974",
+    "name": "Trạm thu phí (node/9945302974)",
+    "coordinates": {
+      "longitude": 106.8476977,
+      "latitude": 10.9802512
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10001910780",
+    "name": "Trạm thu phí (node/10001910780)",
+    "coordinates": {
+      "longitude": 105.7718494,
+      "latitude": 21.6358823
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10001910785",
+    "name": "Trạm thu phí (node/10001910785)",
+    "coordinates": {
+      "longitude": 105.7711477,
+      "latitude": 21.6364207
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10001978672",
+    "name": "Trạm thu phí (node/10001978672)",
+    "coordinates": {
+      "longitude": 105.7863068,
+      "latitude": 21.6441157
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10001978675",
+    "name": "Trạm thu phí (node/10001978675)",
+    "coordinates": {
+      "longitude": 105.7861744,
+      "latitude": 21.6440768
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10015693414",
+    "name": "Trạm thu phí (node/10015693414)",
+    "coordinates": {
+      "longitude": 106.8996425,
+      "latitude": 11.0236646
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10030773244",
+    "name": "Trạm thu phí (node/10030773244)",
+    "coordinates": {
+      "longitude": 106.7749224,
+      "latitude": 11.027578
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10030773245",
+    "name": "Trạm thu phí (node/10030773245)",
+    "coordinates": {
+      "longitude": 106.7748522,
+      "latitude": 11.0275676
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10091658975",
+    "name": "Trạm thu phí (node/10091658975)",
+    "coordinates": {
+      "longitude": 105.8017236,
+      "latitude": 21.2137492
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10091658976",
+    "name": "Trạm thu phí (node/10091658976)",
+    "coordinates": {
+      "longitude": 105.80263,
+      "latitude": 21.2134241
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10091658977",
+    "name": "Trạm thu phí (node/10091658977)",
+    "coordinates": {
+      "longitude": 105.7967899,
+      "latitude": 21.2150804
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10114180887",
+    "name": "Trạm thu phí (node/10114180887)",
+    "coordinates": {
+      "longitude": 105.3980263,
+      "latitude": 20.9652672
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10114180888",
+    "name": "Trạm thu phí (node/10114180888)",
+    "coordinates": {
+      "longitude": 105.3981318,
+      "latitude": 20.9652305
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10127340287",
+    "name": "Trạm thu phí (node/10127340287)",
+    "coordinates": {
+      "longitude": 106.6945244,
+      "latitude": 10.7287125
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10127340288",
+    "name": "Trạm thu phí (node/10127340288)",
+    "coordinates": {
+      "longitude": 106.6945303,
+      "latitude": 10.7285744
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10127358444",
+    "name": "Trạm thu phí (node/10127358444)",
+    "coordinates": {
+      "longitude": 106.6945415,
+      "latitude": 10.7282521
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10127358445",
+    "name": "Trạm thu phí (node/10127358445)",
+    "coordinates": {
+      "longitude": 106.6945402,
+      "latitude": 10.7281274
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10156874568",
+    "name": "Trạm thu phí (node/10156874568)",
+    "coordinates": {
+      "longitude": 106.723887,
+      "latitude": 20.7761939
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10185562123",
+    "name": "Trạm thu phí (node/10185562123)",
+    "coordinates": {
+      "longitude": 106.5726631,
+      "latitude": 20.9084412
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10196742008",
+    "name": "Trạm thu phí (node/10196742008)",
+    "coordinates": {
+      "longitude": 106.4394739,
+      "latitude": 10.7775663
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198600409",
+    "name": "Trạm thu phí (node/10198600409)",
+    "coordinates": {
+      "longitude": 107.8223441,
+      "latitude": 12.5609807
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198600410",
+    "name": "Trạm thu phí (node/10198600410)",
+    "coordinates": {
+      "longitude": 107.822395,
+      "latitude": 12.5612227
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198601713",
+    "name": "Trạm thu phí (node/10198601713)",
+    "coordinates": {
+      "longitude": 105.9312135,
+      "latitude": 9.6597376
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198616915",
+    "name": "Trạm thu phí (node/10198616915)",
+    "coordinates": {
+      "longitude": 108.3263162,
+      "latitude": 11.2036885
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198616916",
+    "name": "Trạm thu phí (node/10198616916)",
+    "coordinates": {
+      "longitude": 108.3262981,
+      "latitude": 11.2035997
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198627129",
+    "name": "Trạm thu phí (node/10198627129)",
+    "coordinates": {
+      "longitude": 105.71238,
+      "latitude": 9.374104
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198627130",
+    "name": "Trạm thu phí (node/10198627130)",
+    "coordinates": {
+      "longitude": 105.7122544,
+      "latitude": 9.3741072
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198817951",
+    "name": "Trạm thu phí (node/10198817951)",
+    "coordinates": {
+      "longitude": 106.4395773,
+      "latitude": 10.7775487
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198842783",
+    "name": "Trạm Thu Phí Hàm Rồng",
+    "coordinates": {
+      "longitude": 108.007914,
+      "latitude": 13.8743073
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198842784",
+    "name": "Trạm Thu Phí Hàm Rồng",
+    "coordinates": {
+      "longitude": 108.0081077,
+      "latitude": 13.8743617
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198877241",
+    "name": "Trạm thu phí (node/10198877241)",
+    "coordinates": {
+      "longitude": 105.6988861,
+      "latitude": 18.6411122
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198877242",
+    "name": "Trạm thu phí (node/10198877242)",
+    "coordinates": {
+      "longitude": 105.6991218,
+      "latitude": 18.6409363
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198878791",
+    "name": "Trạm thu phí (node/10198878791)",
+    "coordinates": {
+      "longitude": 105.7046345,
+      "latitude": 18.6486748
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198878792",
+    "name": "Trạm thu phí (node/10198878792)",
+    "coordinates": {
+      "longitude": 105.7045709,
+      "latitude": 18.6485999
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198933877",
+    "name": "Trạm thu phí (node/10198933877)",
+    "coordinates": {
+      "longitude": 106.3676487,
+      "latitude": 20.5582339
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198933880",
+    "name": "Trạm thu phí (node/10198933880)",
+    "coordinates": {
+      "longitude": 106.3679126,
+      "latitude": 20.5587286
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10198957829",
+    "name": "Trạm thu phí (node/10198957829)",
+    "coordinates": {
+      "longitude": 106.0490359,
+      "latitude": 20.6589535
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10206196266",
+    "name": "Trạm thu phí (node/10206196266)",
+    "coordinates": {
+      "longitude": 106.5191271,
+      "latitude": 20.9648526
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10206196463",
+    "name": "Trạm thu phí (node/10206196463)",
+    "coordinates": {
+      "longitude": 106.9031421,
+      "latitude": 20.9862601
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10206270291",
+    "name": "Trạm thu phí (node/10206270291)",
+    "coordinates": {
+      "longitude": 107.3550042,
+      "latitude": 21.0088754
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10206355878",
+    "name": "Trạm thu phí Km 93+160 Bắc Giang - Lạng Sơn",
+    "coordinates": {
+      "longitude": 106.295922,
+      "latitude": 21.4573817
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10208878397",
+    "name": "Trạm thu phí (node/10208878397)",
+    "coordinates": {
+      "longitude": 107.390575,
+      "latitude": 11.9122346
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10208878402",
+    "name": "Trạm thu phí (node/10208878402)",
+    "coordinates": {
+      "longitude": 107.3907281,
+      "latitude": 11.9120625
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10222717444",
+    "name": "Trạm thu phí (node/10222717444)",
+    "coordinates": {
+      "longitude": 106.0319739,
+      "latitude": 10.4071156
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10222717445",
+    "name": "Trạm thu phí (node/10222717445)",
+    "coordinates": {
+      "longitude": 106.0321193,
+      "latitude": 10.4071412
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10236670094",
+    "name": "Trạm thu phí Dung Quất",
+    "coordinates": {
+      "longitude": 108.7340259,
+      "latitude": 15.3522312
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10236670095",
+    "name": "Trạm thu phí (node/10236670095)",
+    "coordinates": {
+      "longitude": 108.7340226,
+      "latitude": 15.3521123
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10690742378",
+    "name": "Trạm thu phí (node/10690742378)",
+    "coordinates": {
+      "longitude": 105.7942839,
+      "latitude": 21.2148895
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10699151342",
+    "name": "Trạm thu phí (node/10699151342)",
+    "coordinates": {
+      "longitude": 106.7240686,
+      "latitude": 20.8244082
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10699182593",
+    "name": "Trạm thu phí (node/10699182593)",
+    "coordinates": {
+      "longitude": 105.6680492,
+      "latitude": 18.7274856
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10699207070",
+    "name": "Trạm thu phí (node/10699207070)",
+    "coordinates": {
+      "longitude": 108.3701817,
+      "latitude": 11.7467905
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10699207071",
+    "name": "Trạm thu phí (node/10699207071)",
+    "coordinates": {
+      "longitude": 108.3701894,
+      "latitude": 11.7466771
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10701457612",
+    "name": "Trạm thu phí (node/10701457612)",
+    "coordinates": {
+      "longitude": 105.7131119,
+      "latitude": 10.0787837
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10701516306",
+    "name": "Trạm thu phí (node/10701516306)",
+    "coordinates": {
+      "longitude": 109.0607061,
+      "latitude": 13.9469428
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10701516307",
+    "name": "Trạm thu phí (node/10701516307)",
+    "coordinates": {
+      "longitude": 109.0607046,
+      "latitude": 13.9468293
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10739323562",
+    "name": "Trạm thu phí (node/10739323562)",
+    "coordinates": {
+      "longitude": 106.7240439,
+      "latitude": 20.7760516
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10779240467",
+    "name": "Trạm thu phí (node/10779240467)",
+    "coordinates": {
+      "longitude": 106.4579373,
+      "latitude": 10.6666334
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10779240469",
+    "name": "Trạm thu phí (node/10779240469)",
+    "coordinates": {
+      "longitude": 106.4580445,
+      "latitude": 10.6667201
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10779240471",
+    "name": "Trạm thu phí (node/10779240471)",
+    "coordinates": {
+      "longitude": 106.4580121,
+      "latitude": 10.6666967
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10779240472",
+    "name": "Trạm thu phí (node/10779240472)",
+    "coordinates": {
+      "longitude": 106.4579625,
+      "latitude": 10.6666673
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10798300283",
+    "name": "Trạm thu phí (node/10798300283)",
+    "coordinates": {
+      "longitude": 106.7438494,
+      "latitude": 10.5795692
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10798300303",
+    "name": "Trạm thu phí (node/10798300303)",
+    "coordinates": {
+      "longitude": 106.7488785,
+      "latitude": 10.5723342
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10818947015",
+    "name": "Trạm thu phí (node/10818947015)",
+    "coordinates": {
+      "longitude": 106.6665978,
+      "latitude": 10.9224779
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10818947016",
+    "name": "Trạm thu phí (node/10818947016)",
+    "coordinates": {
+      "longitude": 106.6661701,
+      "latitude": 10.9203165
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10823778102",
+    "name": "Trạm thu phí (node/10823778102)",
+    "coordinates": {
+      "longitude": 106.9119216,
+      "latitude": 10.8796752
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10823778103",
+    "name": "Trạm thu phí (node/10823778103)",
+    "coordinates": {
+      "longitude": 106.9118135,
+      "latitude": 10.8795834
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10826144162",
+    "name": "Trạm thu phí (node/10826144162)",
+    "coordinates": {
+      "longitude": 107.6375256,
+      "latitude": 12.1883093
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10826144165",
+    "name": "Trạm thu phí (node/10826144165)",
+    "coordinates": {
+      "longitude": 107.6377142,
+      "latitude": 12.1884476
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10828855520",
+    "name": "Trạm thu phí (node/10828855520)",
+    "coordinates": {
+      "longitude": 106.1647913,
+      "latitude": 10.4121842
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10828855521",
+    "name": "Trạm thu phí (node/10828855521)",
+    "coordinates": {
+      "longitude": 106.1648993,
+      "latitude": 10.4121459
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10845323674",
+    "name": "Trạm thu phí (node/10845323674)",
+    "coordinates": {
+      "longitude": 105.6455787,
+      "latitude": 21.145238
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10845323675",
+    "name": "Trạm thu phí (node/10845323675)",
+    "coordinates": {
+      "longitude": 105.647083,
+      "latitude": 21.1593972
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10898771282",
+    "name": "Trạm thu phí (node/10898771282)",
+    "coordinates": {
+      "longitude": 106.6440943,
+      "latitude": 10.4628211
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10898771287",
+    "name": "Trạm thu phí (node/10898771287)",
+    "coordinates": {
+      "longitude": 106.6442439,
+      "latitude": 10.4628794
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907416202",
+    "name": "Trạm thu phí (node/10907416202)",
+    "coordinates": {
+      "longitude": 103.00661,
+      "latitude": 21.4016859
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907416203",
+    "name": "Trạm thu phí (node/10907416203)",
+    "coordinates": {
+      "longitude": 103.0066356,
+      "latitude": 21.4016269
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907428164",
+    "name": "Trạm thu phí (node/10907428164)",
+    "coordinates": {
+      "longitude": 109.3463377,
+      "latitude": 13.0506712
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907438877",
+    "name": "Trạm thu phí (node/10907438877)",
+    "coordinates": {
+      "longitude": 105.4736114,
+      "latitude": 19.892283
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907438878",
+    "name": "Trạm thu phí (node/10907438878)",
+    "coordinates": {
+      "longitude": 105.4736789,
+      "latitude": 19.8922233
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907454223",
+    "name": "Trạm thu phí (node/10907454223)",
+    "coordinates": {
+      "longitude": 106.5894119,
+      "latitude": 17.5112184
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907454224",
+    "name": "Trạm thu phí (node/10907454224)",
+    "coordinates": {
+      "longitude": 106.5895298,
+      "latitude": 17.5111431
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907472853",
+    "name": "Trạm thu phí (node/10907472853)",
+    "coordinates": {
+      "longitude": 108.0048236,
+      "latitude": 14.0072277
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907472854",
+    "name": "Trạm thu phí (node/10907472854)",
+    "coordinates": {
+      "longitude": 108.0048237,
+      "latitude": 14.0071618
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907487952",
+    "name": "Trạm thu phí (node/10907487952)",
+    "coordinates": {
+      "longitude": 105.1758708,
+      "latitude": 9.1751426
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907496354",
+    "name": "Trạm thu phí (node/10907496354)",
+    "coordinates": {
+      "longitude": 105.1336042,
+      "latitude": 9.9609607
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10907496355",
+    "name": "Trạm thu phí (node/10907496355)",
+    "coordinates": {
+      "longitude": 105.1335593,
+      "latitude": 9.9609497
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10944187635",
+    "name": "Trạm thu phí (node/10944187635)",
+    "coordinates": {
+      "longitude": 109.0688987,
+      "latitude": 12.5071048
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10981892053",
+    "name": "Trạm thu phí (node/10981892053)",
+    "coordinates": {
+      "longitude": 105.6469968,
+      "latitude": 10.1122899
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10991814042",
+    "name": "Trạm thu phí (node/10991814042)",
+    "coordinates": {
+      "longitude": 107.6983868,
+      "latitude": 16.3944879
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10991814043",
+    "name": "Trạm thu phí (node/10991814043)",
+    "coordinates": {
+      "longitude": 107.6983893,
+      "latitude": 16.3943747
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10997726246",
+    "name": "Trạm thu phí (node/10997726246)",
+    "coordinates": {
+      "longitude": 107.4760741,
+      "latitude": 21.3088527
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10997726248",
+    "name": "Trạm thu phí Đầm Hà",
+    "coordinates": {
+      "longitude": 107.5531324,
+      "latitude": 21.3486709
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10997726249",
+    "name": "Trạm thu phí Đầm Hà",
+    "coordinates": {
+      "longitude": 107.5532368,
+      "latitude": 21.3487178
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10997759811",
+    "name": "Trạm thu phí (node/10997759811)",
+    "coordinates": {
+      "longitude": 107.4762138,
+      "latitude": 21.3085741
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10997783392",
+    "name": "Trạm thu phí Hải Hà",
+    "coordinates": {
+      "longitude": 107.7057598,
+      "latitude": 21.4650704
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10997784001",
+    "name": "Trạm thu phí (node/10997784001)",
+    "coordinates": {
+      "longitude": 106.2951116,
+      "latitude": 10.4354362
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/10997784002",
+    "name": "Trạm thu phí (node/10997784002)",
+    "coordinates": {
+      "longitude": 106.2951365,
+      "latitude": 10.4352222
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11056022917",
+    "name": "Trạm thu phí (node/11056022917)",
+    "coordinates": {
+      "longitude": 106.6266071,
+      "latitude": 10.7130135
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11056022918",
+    "name": "Trạm thu phí (node/11056022918)",
+    "coordinates": {
+      "longitude": 106.6267568,
+      "latitude": 10.7118943
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11056022919",
+    "name": "Trạm thu phí (node/11056022919)",
+    "coordinates": {
+      "longitude": 106.6318472,
+      "latitude": 10.7188567
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11056022920",
+    "name": "Trạm thu phí (node/11056022920)",
+    "coordinates": {
+      "longitude": 106.6328216,
+      "latitude": 10.7182144
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11115627566",
+    "name": "Trạm thu phí (node/11115627566)",
+    "coordinates": {
+      "longitude": 106.643292,
+      "latitude": 10.9840508
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11141021752",
+    "name": "Trạm thu phí (node/11141021752)",
+    "coordinates": {
+      "longitude": 103.9070252,
+      "latitude": 22.4166258
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11155182564",
+    "name": "Trạm thu phí (node/11155182564)",
+    "coordinates": {
+      "longitude": 105.4040964,
+      "latitude": 21.2854862
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11167339978",
+    "name": "Trạm thu phí (node/11167339978)",
+    "coordinates": {
+      "longitude": 106.891049,
+      "latitude": 20.8115537
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11183842756",
+    "name": "Trạm thu phí (node/11183842756)",
+    "coordinates": {
+      "longitude": 103.9070398,
+      "latitude": 22.4167523
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11250157855",
+    "name": "Trạm thu phí (node/11250157855)",
+    "coordinates": {
+      "longitude": 106.6759892,
+      "latitude": 10.6348615
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11250157856",
+    "name": "Trạm thu phí (node/11250157856)",
+    "coordinates": {
+      "longitude": 106.6736072,
+      "latitude": 10.6326099
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11266480548",
+    "name": "Trạm thu phí (node/11266480548)",
+    "coordinates": {
+      "longitude": 109.1744402,
+      "latitude": 13.7034104
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11266480549",
+    "name": "Trạm thu phí (node/11266480549)",
+    "coordinates": {
+      "longitude": 109.1744677,
+      "latitude": 13.703889
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11276617927",
+    "name": "Trạm thu phí (node/11276617927)",
+    "coordinates": {
+      "longitude": 106.9825805,
+      "latitude": 20.8584239
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11291071236",
+    "name": "Trạm thu phí (node/11291071236)",
+    "coordinates": {
+      "longitude": 108.8209369,
+      "latitude": 11.4662913
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11291071243",
+    "name": "Trạm thu phí (node/11291071243)",
+    "coordinates": {
+      "longitude": 108.8204112,
+      "latitude": 11.4670503
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11291071250",
+    "name": "Trạm thu phí (node/11291071250)",
+    "coordinates": {
+      "longitude": 108.8209711,
+      "latitude": 11.4681469
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11291071259",
+    "name": "Trạm thu phí (node/11291071259)",
+    "coordinates": {
+      "longitude": 108.8218737,
+      "latitude": 11.4677198
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11304967563",
+    "name": "Trạm thu phí (node/11304967563)",
+    "coordinates": {
+      "longitude": 107.3695165,
+      "latitude": 10.8874347
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11304967564",
+    "name": "Trạm thu phí (node/11304967564)",
+    "coordinates": {
+      "longitude": 107.3698239,
+      "latitude": 10.8867938
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11304967565",
+    "name": "Trạm thu phí (node/11304967565)",
+    "coordinates": {
+      "longitude": 107.3657895,
+      "latitude": 10.8856623
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11304967566",
+    "name": "Trạm thu phí (node/11304967566)",
+    "coordinates": {
+      "longitude": 107.3659241,
+      "latitude": 10.8850885
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11365543153",
+    "name": "Trạm thu phí (node/11365543153)",
+    "coordinates": {
+      "longitude": 106.143834,
+      "latitude": 10.3933812
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11365543157",
+    "name": "Trạm thu phí (node/11365543157)",
+    "coordinates": {
+      "longitude": 106.1425977,
+      "latitude": 10.3930947
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11407995238",
+    "name": "Trạm thu phí (node/11407995238)",
+    "coordinates": {
+      "longitude": 106.6638142,
+      "latitude": 10.8127505
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11407997072",
+    "name": "Trạm thu phí (node/11407997072)",
+    "coordinates": {
+      "longitude": 106.6640175,
+      "latitude": 10.8140151
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11409583443",
+    "name": "Trạm thu phí (node/11409583443)",
+    "coordinates": {
+      "longitude": 106.6657543,
+      "latitude": 10.8158389
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11438719474",
+    "name": "Trạm thu phí (node/11438719474)",
+    "coordinates": {
+      "longitude": 106.6406075,
+      "latitude": 10.7905456
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11438719481",
+    "name": "Trạm thu phí (node/11438719481)",
+    "coordinates": {
+      "longitude": 106.6408137,
+      "latitude": 10.790555
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11458540415",
+    "name": "Trạm thu phí (node/11458540415)",
+    "coordinates": {
+      "longitude": 106.6431747,
+      "latitude": 10.9835204
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11458650423",
+    "name": "Trạm thu phí (node/11458650423)",
+    "coordinates": {
+      "longitude": 106.6635431,
+      "latitude": 10.814217
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11505199614",
+    "name": "Trạm thu phí (node/11505199614)",
+    "coordinates": {
+      "longitude": 105.8035589,
+      "latitude": 21.2134308
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11572621763",
+    "name": "Trạm thu phí Km 98+320",
+    "coordinates": {
+      "longitude": 105.8962614,
+      "latitude": 10.3350201
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11572621764",
+    "name": "Trạm thu phí Km 98+320",
+    "coordinates": {
+      "longitude": 105.896377,
+      "latitude": 10.3348917
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11577934838",
+    "name": "Trạm thu phí (node/11577934838)",
+    "coordinates": {
+      "longitude": 106.5920191,
+      "latitude": 10.755027
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11577934839",
+    "name": "Trạm thu phí (node/11577934839)",
+    "coordinates": {
+      "longitude": 106.5922984,
+      "latitude": 10.7550702
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11619047222",
+    "name": "Trạm thu phí (node/11619047222)",
+    "coordinates": {
+      "longitude": 104.0835269,
+      "latitude": 22.362563
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11619047225",
+    "name": "Trạm thu phí (node/11619047225)",
+    "coordinates": {
+      "longitude": 104.0834729,
+      "latitude": 22.3625182
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11619047243",
+    "name": "Trạm thu phí (node/11619047243)",
+    "coordinates": {
+      "longitude": 104.0809068,
+      "latitude": 22.3650959
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11619047244",
+    "name": "Trạm thu phí (node/11619047244)",
+    "coordinates": {
+      "longitude": 104.0809412,
+      "latitude": 22.3651339
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11652975737",
+    "name": "Trạm thu phí (node/11652975737)",
+    "coordinates": {
+      "longitude": 103.8308627,
+      "latitude": 22.3308145
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11655437437",
+    "name": "Trạm thu phí (node/11655437437)",
+    "coordinates": {
+      "longitude": 106.6012759,
+      "latitude": 10.8174711
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11655437438",
+    "name": "Trạm thu phí (node/11655437438)",
+    "coordinates": {
+      "longitude": 106.601468,
+      "latitude": 10.8171892
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11656195631",
+    "name": "Trạm thu phí (node/11656195631)",
+    "coordinates": {
+      "longitude": 105.7620604,
+      "latitude": 20.976454
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11656273657",
+    "name": "Trạm thu phí (node/11656273657)",
+    "coordinates": {
+      "longitude": 105.7580439,
+      "latitude": 20.973322
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11664673965",
+    "name": "Trạm thu phí (node/11664673965)",
+    "coordinates": {
+      "longitude": 106.8943522,
+      "latitude": 11.5773402
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11664675878",
+    "name": "Trạm thu phí (node/11664675878)",
+    "coordinates": {
+      "longitude": 106.8944521,
+      "latitude": 11.5774059
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11667995552",
+    "name": "Trạm thu phí (node/11667995552)",
+    "coordinates": {
+      "longitude": 106.8455661,
+      "latitude": 11.0375694
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11668326605",
+    "name": "Trạm thu phí (node/11668326605)",
+    "coordinates": {
+      "longitude": 109.1395818,
+      "latitude": 12.3912422
+    },
+    "charge": 135000
+  },
+  {
+    "id": "node/11689665701",
+    "name": "Trạm thu phí (node/11689665701)",
+    "coordinates": {
+      "longitude": 107.9545595,
+      "latitude": 10.9176848
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11689665702",
+    "name": "Trạm thu phí (node/11689665702)",
+    "coordinates": {
+      "longitude": 107.9546307,
+      "latitude": 10.9175656
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11692266162",
+    "name": "Trạm thu phí (node/11692266162)",
+    "coordinates": {
+      "longitude": 106.7949671,
+      "latitude": 11.0567631
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11692266163",
+    "name": "Trạm thu phí (node/11692266163)",
+    "coordinates": {
+      "longitude": 106.800782,
+      "latitude": 11.056657
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11774912496",
+    "name": "Trạm thu phí (node/11774912496)",
+    "coordinates": {
+      "longitude": 103.978735,
+      "latitude": 10.1663626
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11813154461",
+    "name": "Trạm thu phí (node/11813154461)",
+    "coordinates": {
+      "longitude": 107.7421029,
+      "latitude": 10.8625943
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11813154462",
+    "name": "Trạm thu phí (node/11813154462)",
+    "coordinates": {
+      "longitude": 107.7422276,
+      "latitude": 10.8625691
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11813154463",
+    "name": "Trạm thu phí (node/11813154463)",
+    "coordinates": {
+      "longitude": 107.7416292,
+      "latitude": 10.8588975
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11813154464",
+    "name": "Trạm thu phí (node/11813154464)",
+    "coordinates": {
+      "longitude": 107.7415113,
+      "latitude": 10.8589254
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703708",
+    "name": "Trạm thu phí Cam Thịnh Đông",
+    "coordinates": {
+      "longitude": 109.0965372,
+      "latitude": 11.8807244
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703709",
+    "name": "Trạm thu phí (node/11829703709)",
+    "coordinates": {
+      "longitude": 109.0965962,
+      "latitude": 11.8808265
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703710",
+    "name": "Trạm thu phí Du Long",
+    "coordinates": {
+      "longitude": 109.0567182,
+      "latitude": 11.7467435
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703711",
+    "name": "Trạm thu phí Du Long",
+    "coordinates": {
+      "longitude": 109.0566483,
+      "latitude": 11.7466134
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703712",
+    "name": "Trạm thu phí Phan Rang",
+    "coordinates": {
+      "longitude": 108.8988136,
+      "latitude": 11.6279411
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703713",
+    "name": "Trạm thu phí Phan Rang",
+    "coordinates": {
+      "longitude": 108.8992043,
+      "latitude": 11.6277388
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703714",
+    "name": "Trạm thu phí Phan Rang",
+    "coordinates": {
+      "longitude": 108.8958681,
+      "latitude": 11.6303596
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703715",
+    "name": "Trạm thu phí Phan Rang",
+    "coordinates": {
+      "longitude": 108.8960018,
+      "latitude": 11.6303591
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11829703716",
+    "name": "Trạm Thu Phí Cam Lâm",
+    "coordinates": {
+      "longitude": 109.124597,
+      "latitude": 12.0572109
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11850949366",
+    "name": "Trạm thu phí (node/11850949366)",
+    "coordinates": {
+      "longitude": 108.7229618,
+      "latitude": 11.3095042
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11850949367",
+    "name": "Trạm thu phí (node/11850949367)",
+    "coordinates": {
+      "longitude": 108.7231071,
+      "latitude": 11.3094642
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11860353642",
+    "name": "Trạm thu phí Hải Hà",
+    "coordinates": {
+      "longitude": 107.705702,
+      "latitude": 21.4650323
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11873229076",
+    "name": "Trạm thu phí (node/11873229076)",
+    "coordinates": {
+      "longitude": 103.9787778,
+      "latitude": 10.1662396
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11910194124",
+    "name": "Trạm Thu phí Diên Khánh",
+    "coordinates": {
+      "longitude": 109.0237223,
+      "latitude": 12.2546372
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11910194125",
+    "name": "Trạm Thu phí Diên Khánh",
+    "coordinates": {
+      "longitude": 109.023641,
+      "latitude": 12.2547253
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11910227077",
+    "name": "Trạm Thu Phí Cam Lâm",
+    "coordinates": {
+      "longitude": 109.1245588,
+      "latitude": 12.0573146
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11921627309",
+    "name": "Trạm thu phí (node/11921627309)",
+    "coordinates": {
+      "longitude": 106.6997767,
+      "latitude": 10.8868162
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11938173242",
+    "name": "Trạm thu phí (node/11938173242)",
+    "coordinates": {
+      "longitude": 105.5865074,
+      "latitude": 18.8234281
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11938173243",
+    "name": "Trạm thu phí (node/11938173243)",
+    "coordinates": {
+      "longitude": 105.5865241,
+      "latitude": 18.8233484
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11938173244",
+    "name": "Trạm thu phí (node/11938173244)",
+    "coordinates": {
+      "longitude": 105.5819686,
+      "latitude": 18.8218016
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11938173245",
+    "name": "Trạm thu phí (node/11938173245)",
+    "coordinates": {
+      "longitude": 105.5820048,
+      "latitude": 18.8217289
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11938173246",
+    "name": "Trạm thu phí (node/11938173246)",
+    "coordinates": {
+      "longitude": 105.5617272,
+      "latitude": 18.9626365
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11938173247",
+    "name": "Trạm thu phí (node/11938173247)",
+    "coordinates": {
+      "longitude": 105.5619003,
+      "latitude": 18.9626274
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11941138570",
+    "name": "Trạm thu phí (node/11941138570)",
+    "coordinates": {
+      "longitude": 105.9503165,
+      "latitude": 20.5785757
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11941138571",
+    "name": "Trạm thu phí (node/11941138571)",
+    "coordinates": {
+      "longitude": 105.9513075,
+      "latitude": 20.5786486
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11946078822",
+    "name": "Trạm thu phí (node/11946078822)",
+    "coordinates": {
+      "longitude": 106.2021974,
+      "latitude": 20.8510937
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11946078823",
+    "name": "Trạm thu phí (node/11946078823)",
+    "coordinates": {
+      "longitude": 106.2021085,
+      "latitude": 20.8509688
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11949138224",
+    "name": "Trạm Thu Phí Bến Lức",
+    "coordinates": {
+      "longitude": 107.0198333,
+      "latitude": 10.6756664
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11949138225",
+    "name": "Trạm Thu Phí Bến Lức",
+    "coordinates": {
+      "longitude": 107.0197586,
+      "latitude": 10.6754024
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11951234946",
+    "name": "Trạm thu phí (node/11951234946)",
+    "coordinates": {
+      "longitude": 105.9674542,
+      "latitude": 20.4470525
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11951234947",
+    "name": "Trạm thu phí (node/11951234947)",
+    "coordinates": {
+      "longitude": 105.9668592,
+      "latitude": 20.4469769
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11951234948",
+    "name": "Trạm thu phí (node/11951234948)",
+    "coordinates": {
+      "longitude": 105.9674621,
+      "latitude": 20.4443771
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11951234949",
+    "name": "Trạm thu phí (node/11951234949)",
+    "coordinates": {
+      "longitude": 105.9680837,
+      "latitude": 20.4444671
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/11968451551",
+    "name": "Trạm thu phí (node/11968451551)",
+    "coordinates": {
+      "longitude": 106.579145,
+      "latitude": 10.7633083
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12012508420",
+    "name": "Trạm thu phí (node/12012508420)",
+    "coordinates": {
+      "longitude": 105.654141,
+      "latitude": 18.5364425
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12012508421",
+    "name": "Trạm thu phí (node/12012508421)",
+    "coordinates": {
+      "longitude": 105.6542936,
+      "latitude": 18.5364426
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12086678378",
+    "name": "Trạm thu phí (node/12086678378)",
+    "coordinates": {
+      "longitude": 108.2030643,
+      "latitude": 16.0570439
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12086678379",
+    "name": "Trạm thu phí (node/12086678379)",
+    "coordinates": {
+      "longitude": 108.2030756,
+      "latitude": 16.0569891
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12095293543",
+    "name": "Trạm thu phí (node/12095293543)",
+    "coordinates": {
+      "longitude": 105.9515821,
+      "latitude": 20.5749193
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12095293551",
+    "name": "Trạm thu phí (node/12095293551)",
+    "coordinates": {
+      "longitude": 105.9507392,
+      "latitude": 20.5748125
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12165185610",
+    "name": "Trạm thu phí (node/12165185610)",
+    "coordinates": {
+      "longitude": 106.7892256,
+      "latitude": 10.6743603
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12165185611",
+    "name": "Trạm thu phí (node/12165185611)",
+    "coordinates": {
+      "longitude": 106.7663642,
+      "latitude": 10.674728
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12269366786",
+    "name": "Trạm Thu Phí Hà Nội - Bắc Giang",
+    "coordinates": {
+      "longitude": 105.9602778,
+      "latitude": 21.0903898
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12288441185",
+    "name": "Trạm thu phí (node/12288441185)",
+    "coordinates": {
+      "longitude": 106.0920327,
+      "latitude": 21.0799995
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12288441186",
+    "name": "Trạm thu phí (node/12288441186)",
+    "coordinates": {
+      "longitude": 106.0923036,
+      "latitude": 21.0801793
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12304058928",
+    "name": "Trạm thu phí (node/12304058928)",
+    "coordinates": {
+      "longitude": 104.0834302,
+      "latitude": 22.3624799
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12304058931",
+    "name": "Trạm thu phí (node/12304058931)",
+    "coordinates": {
+      "longitude": 104.0809802,
+      "latitude": 22.3651754
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12307394512",
+    "name": "Trạm thu phí (node/12307394512)",
+    "coordinates": {
+      "longitude": 106.2766218,
+      "latitude": 21.1165794
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12307394516",
+    "name": "Trạm thu phí (node/12307394516)",
+    "coordinates": {
+      "longitude": 106.2766215,
+      "latitude": 21.1165227
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12307394520",
+    "name": "Trạm thu phí (node/12307394520)",
+    "coordinates": {
+      "longitude": 106.276479,
+      "latitude": 21.1166789
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12307394523",
+    "name": "Trạm thu phí (node/12307394523)",
+    "coordinates": {
+      "longitude": 106.2764824,
+      "latitude": 21.1167878
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12307394543",
+    "name": "Trạm Thu Phí Hà Nội - Bắc Giang",
+    "coordinates": {
+      "longitude": 105.9606373,
+      "latitude": 21.0902906
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12307429052",
+    "name": "Trạm Thu Phí Pháp Vân",
+    "coordinates": {
+      "longitude": 105.8611299,
+      "latitude": 20.9073123
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12309517555",
+    "name": "Trạm thu phí (node/12309517555)",
+    "coordinates": {
+      "longitude": 106.0125208,
+      "latitude": 20.9492488
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12309517556",
+    "name": "Trạm thu phí (node/12309517556)",
+    "coordinates": {
+      "longitude": 106.0124985,
+      "latitude": 20.9492137
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12309517557",
+    "name": "Trạm thu phí (node/12309517557)",
+    "coordinates": {
+      "longitude": 106.0124777,
+      "latitude": 20.9491756
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12309517558",
+    "name": "Trạm thu phí (node/12309517558)",
+    "coordinates": {
+      "longitude": 106.0125013,
+      "latitude": 20.9494109
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12309517563",
+    "name": "Trạm thu phí (node/12309517563)",
+    "coordinates": {
+      "longitude": 106.0125201,
+      "latitude": 20.9494454
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12309517564",
+    "name": "Trạm thu phí (node/12309517564)",
+    "coordinates": {
+      "longitude": 106.0125358,
+      "latitude": 20.9494931
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12309550425",
+    "name": "Trạm thu phí (node/12309550425)",
+    "coordinates": {
+      "longitude": 106.0922412,
+      "latitude": 21.080164
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12309550435",
+    "name": "Trạm thu phí (node/12309550435)",
+    "coordinates": {
+      "longitude": 106.0920903,
+      "latitude": 21.0800141
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12323861335",
+    "name": "Trạm thu phí Cầu Bạch Đằng",
+    "coordinates": {
+      "longitude": 106.7849415,
+      "latitude": 20.8627684
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12323861336",
+    "name": "Trạm thu phí Cầu Bạch Đằng",
+    "coordinates": {
+      "longitude": 106.7849049,
+      "latitude": 20.8628088
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12323861337",
+    "name": "Trạm thu phí Cầu Bạch Đằng",
+    "coordinates": {
+      "longitude": 106.7848751,
+      "latitude": 20.8628445
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12323861345",
+    "name": "Trạm thu phí Cầu Bạch Đằng",
+    "coordinates": {
+      "longitude": 106.7846843,
+      "latitude": 20.862896
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12323861346",
+    "name": "Trạm thu phí Cầu Bạch Đằng",
+    "coordinates": {
+      "longitude": 106.7847205,
+      "latitude": 20.862864
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12323861347",
+    "name": "Trạm thu phí Cầu Bạch Đằng",
+    "coordinates": {
+      "longitude": 106.7847428,
+      "latitude": 20.862828
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12369764927",
+    "name": "Trạm Thu Phí Bắc Thăng Long - Nội Bài",
+    "coordinates": {
+      "longitude": 105.7797789,
+      "latitude": 21.2033497
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12397550006",
+    "name": "Trạm thu phí (node/12397550006)",
+    "coordinates": {
+      "longitude": 109.2138762,
+      "latitude": 12.0091434
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12415269913",
+    "name": "Mien Phe",
+    "coordinates": {
+      "longitude": 109.1706975,
+      "latitude": 12.2563495
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12415269915",
+    "name": "Mien Phe",
+    "coordinates": {
+      "longitude": 109.17056,
+      "latitude": 12.2566013
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12450564745",
+    "name": "Trạm Thu Phí Hưng Tây",
+    "coordinates": {
+      "longitude": 105.6137435,
+      "latitude": 18.7069946
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12450595927",
+    "name": "Trạm Thu Phí Hưng Tây",
+    "coordinates": {
+      "longitude": 105.6139972,
+      "latitude": 18.7074149
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12452632185",
+    "name": "Trạm thu phí (node/12452632185)",
+    "coordinates": {
+      "longitude": 108.7577229,
+      "latitude": 15.1095548
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12452756354",
+    "name": "Trạm Thu Phí Lương Sơn",
+    "coordinates": {
+      "longitude": 105.513756,
+      "latitude": 20.8703655
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12460992510",
+    "name": "Trạm thu phí (node/12460992510)",
+    "coordinates": {
+      "longitude": 106.9538949,
+      "latitude": 11.5641456
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12462757073",
+    "name": "Trạm thu phí Long Trường",
+    "coordinates": {
+      "longitude": 106.8309516,
+      "latitude": 10.7867072
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12462757074",
+    "name": "Trạm thu phí (node/12462757074)",
+    "coordinates": {
+      "longitude": 106.8307775,
+      "latitude": 10.7867424
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12463230437",
+    "name": "Trạm thu phí (node/12463230437)",
+    "coordinates": {
+      "longitude": 105.7912129,
+      "latitude": 21.2156662
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12463230438",
+    "name": "Trạm thu phí (node/12463230438)",
+    "coordinates": {
+      "longitude": 105.7912342,
+      "latitude": 21.2157383
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12463230439",
+    "name": "Trạm thu phí (node/12463230439)",
+    "coordinates": {
+      "longitude": 105.7912456,
+      "latitude": 21.2157707
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12463230440",
+    "name": "Trạm thu phí (node/12463230440)",
+    "coordinates": {
+      "longitude": 105.7912566,
+      "latitude": 21.215807
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12508683078",
+    "name": "Trạm Thu Phí Quán Hàu",
+    "coordinates": {
+      "longitude": 106.6469186,
+      "latitude": 17.391815
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12508683081",
+    "name": "Trạm Thu Phí Quán Hàu",
+    "coordinates": {
+      "longitude": 106.6469658,
+      "latitude": 17.3919481
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12509819123",
+    "name": "Trạm thu phí (node/12509819123)",
+    "coordinates": {
+      "longitude": 109.2061208,
+      "latitude": 12.2717238
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12511892748",
+    "name": "Trạm thu phí (node/12511892748)",
+    "coordinates": {
+      "longitude": 106.3025526,
+      "latitude": 10.4428411
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12511892749",
+    "name": "Trạm thu phí (node/12511892749)",
+    "coordinates": {
+      "longitude": 106.3026633,
+      "latitude": 10.4429443
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12546930404",
+    "name": "Trạm thu phí (node/12546930404)",
+    "coordinates": {
+      "longitude": 109.1959864,
+      "latitude": 12.2650996
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12552548000",
+    "name": "Trạm thu phí (node/12552548000)",
+    "coordinates": {
+      "longitude": 106.5957691,
+      "latitude": 10.7895925
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12552995619",
+    "name": "Trạm thu phí (node/12552995619)",
+    "coordinates": {
+      "longitude": 109.2149346,
+      "latitude": 12.293519
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12554251809",
+    "name": "Trạm thu phí (node/12554251809)",
+    "coordinates": {
+      "longitude": 109.1694718,
+      "latitude": 12.2708826
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12600009195",
+    "name": "Trạm thu phí (node/12600009195)",
+    "coordinates": {
+      "longitude": 105.6580108,
+      "latitude": 18.5343356
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12600009196",
+    "name": "Trạm thu phí (node/12600009196)",
+    "coordinates": {
+      "longitude": 105.6580146,
+      "latitude": 18.5342021
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12600009197",
+    "name": "Trạm thu phí (node/12600009197)",
+    "coordinates": {
+      "longitude": 106.1203753,
+      "latitude": 20.8557433
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12600009198",
+    "name": "Trạm thu phí (node/12600009198)",
+    "coordinates": {
+      "longitude": 106.1204804,
+      "latitude": 20.855788
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12645469227",
+    "name": "Trạm thu phí (node/12645469227)",
+    "coordinates": {
+      "longitude": 109.0590547,
+      "latitude": 12.1788028
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12645469228",
+    "name": "Trạm thu phí Suối Dầu",
+    "coordinates": {
+      "longitude": 109.0588203,
+      "latitude": 12.1788467
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12673127629",
+    "name": "Trạm thu phí (node/12673127629)",
+    "coordinates": {
+      "longitude": 103.9976398,
+      "latitude": 10.1596702
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12673127630",
+    "name": "Trạm thu phí (node/12673127630)",
+    "coordinates": {
+      "longitude": 103.9977234,
+      "latitude": 10.1596583
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12712095479",
+    "name": "Trạm thu phí (node/12712095479)",
+    "coordinates": {
+      "longitude": 106.6431247,
+      "latitude": 10.9835204
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12723387254",
+    "name": "Trạm thu phí Bắc Quảng Ngãi",
+    "coordinates": {
+      "longitude": 108.7515932,
+      "latitude": 15.1578419
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12723387255",
+    "name": "Trạm thu phí (node/12723387255)",
+    "coordinates": {
+      "longitude": 108.751731,
+      "latitude": 15.1578869
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725711251",
+    "name": "Trạm thu phí Liêm Tuyền (lối vào 5 làn thu phí)",
+    "coordinates": {
+      "longitude": 105.9483204,
+      "latitude": 20.5400187
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725719644",
+    "name": "Trạm thu phí (node/12725719644)",
+    "coordinates": {
+      "longitude": 108.5931874,
+      "latitude": 15.442191
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725719649",
+    "name": "Trạm thu phí Chu Lai",
+    "coordinates": {
+      "longitude": 108.5930922,
+      "latitude": 15.4422839
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725719664",
+    "name": "Trạm thu phí Tam Kỳ",
+    "coordinates": {
+      "longitude": 108.4536766,
+      "latitude": 15.5382626
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725719665",
+    "name": "Trạm thu phí (node/12725719665)",
+    "coordinates": {
+      "longitude": 108.4538394,
+      "latitude": 15.5382803
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725719691",
+    "name": "Trạm thu phí (node/12725719691)",
+    "coordinates": {
+      "longitude": 108.3353142,
+      "latitude": 15.7102492
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725719694",
+    "name": "Trạm thu phí Hà Lam",
+    "coordinates": {
+      "longitude": 108.3354263,
+      "latitude": 15.7103378
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730524",
+    "name": "Trạm thu phí (node/12725730524)",
+    "coordinates": {
+      "longitude": 108.173573,
+      "latitude": 15.8906537
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730529",
+    "name": "Trạm thu phí Phong Thử",
+    "coordinates": {
+      "longitude": 108.1737449,
+      "latitude": 15.8906037
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730575",
+    "name": "Trạm thu phí Cao Bồ",
+    "coordinates": {
+      "longitude": 106.0127814,
+      "latitude": 20.2881221
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730599",
+    "name": "Trạm thu phí (node/12725730599)",
+    "coordinates": {
+      "longitude": 106.0126298,
+      "latitude": 20.2880245
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730619",
+    "name": "Trạm thu phí Cao Bồ",
+    "coordinates": {
+      "longitude": 106.0119615,
+      "latitude": 20.2918352
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730624",
+    "name": "Trạm thu phí (node/12725730624)",
+    "coordinates": {
+      "longitude": 106.0117192,
+      "latitude": 20.2917491
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730671",
+    "name": "Trạm thu phí (node/12725730671)",
+    "coordinates": {
+      "longitude": 106.0142501,
+      "latitude": 20.2886161
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730679",
+    "name": "Trạm thu phí (node/12725730679)",
+    "coordinates": {
+      "longitude": 106.0144365,
+      "latitude": 20.2886897
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730687",
+    "name": "Trạm thu phí (node/12725730687)",
+    "coordinates": {
+      "longitude": 105.9483323,
+      "latitude": 20.5380511
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730708",
+    "name": "Trạm thu phí Liêm Tuyền (3 làn thu phí lối vào)",
+    "coordinates": {
+      "longitude": 105.9476465,
+      "latitude": 20.5380313
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12725730710",
+    "name": "Trạm thu phí Liêm Tuyền (7 làn thu phí lối ra)",
+    "coordinates": {
+      "longitude": 105.9475767,
+      "latitude": 20.5400086
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12736353964",
+    "name": "Trạm thu phí (node/12736353964)",
+    "coordinates": {
+      "longitude": 106.9129772,
+      "latitude": 11.0283064
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12738444003",
+    "name": "Trạm thu phí (node/12738444003)",
+    "coordinates": {
+      "longitude": 106.0001078,
+      "latitude": 10.2593107
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12738444004",
+    "name": "Trạm thu phí (node/12738444004)",
+    "coordinates": {
+      "longitude": 106.0029318,
+      "latitude": 10.2684963
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12738755479",
+    "name": "Trạm thu phí (node/12738755479)",
+    "coordinates": {
+      "longitude": 106.6530762,
+      "latitude": 10.8091142
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12741173740",
+    "name": "Trạm thu phí (node/12741173740)",
+    "coordinates": {
+      "longitude": 105.7967994,
+      "latitude": 21.2151222
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12741173742",
+    "name": "Trạm thu phí (node/12741173742)",
+    "coordinates": {
+      "longitude": 105.796778,
+      "latitude": 21.2150471
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12754152528",
+    "name": "Trạm thu phí (node/12754152528)",
+    "coordinates": {
+      "longitude": 109.2137112,
+      "latitude": 12.1965296
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12756458055",
+    "name": "Trạm thu phí (node/12756458055)",
+    "coordinates": {
+      "longitude": 104.1539294,
+      "latitude": 21.7937064
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12757792917",
+    "name": "Trạm thu phí (node/12757792917)",
+    "coordinates": {
+      "longitude": 107.8542758,
+      "latitude": 11.5877412
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12757792918",
+    "name": "Trạm thu phí (node/12757792918)",
+    "coordinates": {
+      "longitude": 107.8542054,
+      "latitude": 11.5878578
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12767896053",
+    "name": "Trạm thu phí (node/12767896053)",
+    "coordinates": {
+      "longitude": 106.2705056,
+      "latitude": 21.3394065
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12767896054",
+    "name": "Trạm thu phí (node/12767896054)",
+    "coordinates": {
+      "longitude": 106.2716744,
+      "latitude": 21.3399207
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12767896055",
+    "name": "Trạm thu phí (node/12767896055)",
+    "coordinates": {
+      "longitude": 106.2721726,
+      "latitude": 21.3359402
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12777064015",
+    "name": "Trạm thu phí (node/12777064015)",
+    "coordinates": {
+      "longitude": 107.053347,
+      "latitude": 20.9556148
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12786478146",
+    "name": "Trạm thu phí (node/12786478146)",
+    "coordinates": {
+      "longitude": 107.327395,
+      "latitude": 21.0031842
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12786478147",
+    "name": "Trạm thu phí (node/12786478147)",
+    "coordinates": {
+      "longitude": 107.3274121,
+      "latitude": 21.0031292
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12786478148",
+    "name": "Trạm thu phí (node/12786478148)",
+    "coordinates": {
+      "longitude": 107.3274279,
+      "latitude": 21.003079
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12786478149",
+    "name": "Trạm thu phí (node/12786478149)",
+    "coordinates": {
+      "longitude": 107.3274414,
+      "latitude": 21.0030376
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12786478150",
+    "name": "Trạm thu phí (node/12786478150)",
+    "coordinates": {
+      "longitude": 107.3274579,
+      "latitude": 21.0029921
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12788166736",
+    "name": "Trạm thu phí (node/12788166736)",
+    "coordinates": {
+      "longitude": 106.9031859,
+      "latitude": 20.9862956
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12788166737",
+    "name": "Trạm thu phí (node/12788166737)",
+    "coordinates": {
+      "longitude": 106.9032235,
+      "latitude": 20.9863261
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12788166738",
+    "name": "Trạm thu phí (node/12788166738)",
+    "coordinates": {
+      "longitude": 106.9032773,
+      "latitude": 20.9863697
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12788166739",
+    "name": "Trạm thu phí (node/12788166739)",
+    "coordinates": {
+      "longitude": 106.9033177,
+      "latitude": 20.9864024
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12788166740",
+    "name": "Trạm thu phí (node/12788166740)",
+    "coordinates": {
+      "longitude": 106.9033992,
+      "latitude": 20.9864684
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12788166741",
+    "name": "Trạm thu phí (node/12788166741)",
+    "coordinates": {
+      "longitude": 106.903438,
+      "latitude": 20.9864999
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12788166742",
+    "name": "Trạm thu phí (node/12788166742)",
+    "coordinates": {
+      "longitude": 106.9031059,
+      "latitude": 20.9862308
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12788166743",
+    "name": "Trạm thu phí (node/12788166743)",
+    "coordinates": {
+      "longitude": 106.9030714,
+      "latitude": 20.9862028
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12798748633",
+    "name": "Trạm thu phí (node/12798748633)",
+    "coordinates": {
+      "longitude": 105.0746197,
+      "latitude": 9.2441147
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12811314246",
+    "name": "Trạm thu phí (node/12811314246)",
+    "coordinates": {
+      "longitude": 106.2028126,
+      "latitude": 22.6806328
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12811314254",
+    "name": "Trạm thu phí (node/12811314254)",
+    "coordinates": {
+      "longitude": 106.2023069,
+      "latitude": 22.6798732
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12856912484",
+    "name": "Trạm thu phí (node/12856912484)",
+    "coordinates": {
+      "longitude": 106.6562369,
+      "latitude": 10.811792
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12866199542",
+    "name": "Trạm thu phí (node/12866199542)",
+    "coordinates": {
+      "longitude": 106.6544188,
+      "latitude": 10.6602585
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12866199543",
+    "name": "Trạm thu phí (node/12866199543)",
+    "coordinates": {
+      "longitude": 106.6545182,
+      "latitude": 10.660257
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12872710332",
+    "name": "Trạm thu phí (node/12872710332)",
+    "coordinates": {
+      "longitude": 106.6529422,
+      "latitude": 10.8109727
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12888026154",
+    "name": "Trạm thu phí (node/12888026154)",
+    "coordinates": {
+      "longitude": 106.14712,
+      "latitude": 9.6364321
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12888026155",
+    "name": "Trạm thu phí (node/12888026155)",
+    "coordinates": {
+      "longitude": 106.1366852,
+      "latitude": 9.6322579
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12888026156",
+    "name": "Trạm thu phí (node/12888026156)",
+    "coordinates": {
+      "longitude": 106.0732158,
+      "latitude": 9.7360148
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12888026157",
+    "name": "Trạm thu phí (node/12888026157)",
+    "coordinates": {
+      "longitude": 106.0907576,
+      "latitude": 9.7358184
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12901439443",
+    "name": "Trạm thu phí (node/12901439443)",
+    "coordinates": {
+      "longitude": 106.6527679,
+      "latitude": 10.8091388
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12901439446",
+    "name": "Trạm thu phí (node/12901439446)",
+    "coordinates": {
+      "longitude": 106.652907,
+      "latitude": 10.8091279
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12901439449",
+    "name": "Trạm thu phí (node/12901439449)",
+    "coordinates": {
+      "longitude": 106.6529913,
+      "latitude": 10.809123
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12901439452",
+    "name": "Trạm thu phí (node/12901439452)",
+    "coordinates": {
+      "longitude": 106.6528355,
+      "latitude": 10.8091313
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12901439454",
+    "name": "Trạm thu phí (node/12901439454)",
+    "coordinates": {
+      "longitude": 106.6527045,
+      "latitude": 10.8091436
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12944179554",
+    "name": "Trạm thu phí (node/12944179554)",
+    "coordinates": {
+      "longitude": 108.9216318,
+      "latitude": 12.202944
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12945944575",
+    "name": "Trạm thu phí (node/12945944575)",
+    "coordinates": {
+      "longitude": 106.8007761,
+      "latitude": 10.9726638
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12945944576",
+    "name": "Trạm thu phí (node/12945944576)",
+    "coordinates": {
+      "longitude": 106.8007587,
+      "latitude": 10.972832
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12964154540",
+    "name": "Trạm thu phí (node/12964154540)",
+    "coordinates": {
+      "longitude": 106.7497099,
+      "latitude": 10.5735695
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12965577285",
+    "name": "Trạm thu phí (node/12965577285)",
+    "coordinates": {
+      "longitude": 106.7783928,
+      "latitude": 10.5897965
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/12965577286",
+    "name": "Trạm thu phí (node/12965577286)",
+    "coordinates": {
+      "longitude": 106.7885299,
+      "latitude": 10.5910858
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13008816153",
+    "name": "Trạm thu phí (node/13008816153)",
+    "coordinates": {
+      "longitude": 105.610922,
+      "latitude": 10.4388157
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13008816154",
+    "name": "Trạm thu phí (node/13008816154)",
+    "coordinates": {
+      "longitude": 105.6087096,
+      "latitude": 10.4364127
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13013629119",
+    "name": "Trạm thu phí (node/13013629119)",
+    "coordinates": {
+      "longitude": 106.2824596,
+      "latitude": 17.5812431
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13041522247",
+    "name": "Trạm thu phí (node/13041522247)",
+    "coordinates": {
+      "longitude": 103.8340231,
+      "latitude": 22.3309041
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13043109620",
+    "name": "20k",
+    "coordinates": {
+      "longitude": 103.7780878,
+      "latitude": 22.3617616
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13077408418",
+    "name": "Trạm thu phí (node/13077408418)",
+    "coordinates": {
+      "longitude": 108.2479405,
+      "latitude": 12.830916
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13077408419",
+    "name": "Trạm thu phí (node/13077408419)",
+    "coordinates": {
+      "longitude": 108.248057,
+      "latitude": 12.8308932
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13137692075",
+    "name": "Trạm thu phí (node/13137692075)",
+    "coordinates": {
+      "longitude": 106.6634695,
+      "latitude": 10.8151366
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13148658999",
+    "name": "Trạm thu phí Cầu Phú Cường",
+    "coordinates": {
+      "longitude": 106.6431918,
+      "latitude": 10.9835317
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13179639559",
+    "name": "Trạm thu phí (node/13179639559)",
+    "coordinates": {
+      "longitude": 105.7877759,
+      "latitude": 10.0529414
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13179639560",
+    "name": "Trạm thu phí (node/13179639560)",
+    "coordinates": {
+      "longitude": 105.7976332,
+      "latitude": 10.0593243
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13239252573",
+    "name": "Trạm thu phí (node/13239252573)",
+    "coordinates": {
+      "longitude": 105.5278706,
+      "latitude": 21.0138374
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13239252587",
+    "name": "Trạm thu phí (node/13239252587)",
+    "coordinates": {
+      "longitude": 105.5279181,
+      "latitude": 21.0138731
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13327483265",
+    "name": "Trạm thu phí (node/13327483265)",
+    "coordinates": {
+      "longitude": 105.4239498,
+      "latitude": 10.4032634
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13327483266",
+    "name": "Trạm thu phí (node/13327483266)",
+    "coordinates": {
+      "longitude": 105.4272422,
+      "latitude": 10.4065302
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13338380132",
+    "name": "Trạm thu phí (node/13338380132)",
+    "coordinates": {
+      "longitude": 106.1404241,
+      "latitude": 20.5910699
+    },
+    "charge": 0
+  },
+  {
+    "id": "node/13338380133",
+    "name": "Trạm thu phí (node/13338380133)",
+    "coordinates": {
+      "longitude": 106.140409,
+      "latitude": 20.5909755
+    },
+    "charge": 0
+  }
+]
