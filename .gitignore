@@ -1,0 +1,7 @@
+# Bỏ qua cache của Visual Studio
+N2/.vs/
+.vs/
+
+# Bỏ qua cache của Python
+**/__pycache__/
+*.pyc
